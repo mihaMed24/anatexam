@@ -93,5 +93,18 @@ CONTENT.crops = {
  "my_hand_palm_card": {"x": 13, "y": 19, "w": 66, "h": 66},
  "my_hand_interossei_card": {"x": 9, "y": 18, "w": 77, "h": 70},
  "my_topo_posterior_card": {"x": 8, "y": 16, "w": 76, "h": 72},
- "my_topo_anterior_card": {"x": 8, "y": 16, "w": 76, "h": 72}
+ "my_topo_anterior_card": {"x": 8, "y": 16, "w": 76, "h": 72},
+ "my_fasc_neck_side_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_neck_cut_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_trunk_front_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_trunk_inside_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_back_cut_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_rectus_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_up_limb_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_up_trunk_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_up_armcut_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_up_forearm_card": {"x": 0, "y": 8, "w": 100, "h": 92},
+ "my_fasc_up_c24_card": {"x": 28, "y": 17, "w": 46, "h": 71},
+ "my_fasc_up_c25_card": {"x": 30, "y": 17, "w": 42, "h": 68},
+ "my_fasc_up_c28_card": {"x": 30, "y": 17, "w": 38, "h": 69}
 };

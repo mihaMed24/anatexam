@@ -3699,6 +3699,569 @@ CONTENT.sections.push({
      ]
     }
    ]
+  },
+  {
+   "id": "m_fasc_upper",
+   "title": "Фасции верхней конечности",
+   "latin": "Fasciae membri superioris",
+   "terms": [
+    {
+     "id": "fascia_pectoralis",
+     "lat": "fascia pectoralis",
+     "ru": "грудная фасция",
+     "translit": "фа́сциа пэктора́лис",
+     "parts": [
+      [
+       "fascia",
+       "фасция"
+      ],
+      [
+       "pectoralis",
+       "грудная"
+      ]
+     ]
+    },
+    {
+     "id": "fascia_axillaris",
+     "lat": "fascia axillaris",
+     "ru": "подмышечная фасция",
+     "translit": "фа́сциа аксилля́рис",
+     "parts": [
+      [
+       "fascia",
+       "фасция"
+      ],
+      [
+       "axillaris",
+       "подмышечная"
+      ]
+     ]
+    },
+    {
+     "id": "fossa_axillaris",
+     "lat": "fossa axillaris",
+     "ru": "подмышечная ямка",
+     "translit": "фо́сса аксилля́рис",
+     "parts": [
+      [
+       "fossa",
+       "ямка"
+      ],
+      [
+       "axillaris",
+       "подмышечная"
+      ]
+     ]
+    },
+    {
+     "id": "fascia_brachii",
+     "lat": "fascia brachii",
+     "ru": "фасция плеча",
+     "translit": "фа́сциа бра́хии",
+     "parts": [
+      [
+       "fascia",
+       "фасция"
+      ],
+      [
+       "brachii",
+       "плеча"
+      ]
+     ]
+    },
+    {
+     "id": "septum_brachii_mediale",
+     "lat": "septum intermusculare brachii mediale",
+     "ru": "медиальная межмышечная перегородка плеча",
+     "translit": "сэ́птум интэрмускуля́рэ бра́хии медиа́лэ",
+     "parts": [
+      [
+       "septum",
+       "перегородка"
+      ],
+      [
+       "intermusculare",
+       "межмышечная"
+      ],
+      [
+       "brachii",
+       "плеча"
+      ],
+      [
+       "mediale",
+       "медиальная"
+      ]
+     ]
+    },
+    {
+     "id": "septum_brachii_laterale",
+     "lat": "septum intermusculare brachii laterale",
+     "ru": "латеральная межмышечная перегородка плеча",
+     "translit": "сэ́птум интэрмускуля́рэ бра́хии латэра́лэ",
+     "parts": [
+      [
+       "septum",
+       "перегородка"
+      ],
+      [
+       "intermusculare",
+       "межмышечная"
+      ],
+      [
+       "brachii",
+       "плеча"
+      ],
+      [
+       "laterale",
+       "латеральная"
+      ]
+     ]
+    },
+    {
+     "id": "sulcus_bicipitalis_medialis",
+     "lat": "sulcus bicipitalis medialis",
+     "ru": "медиальная двуглавая борозда",
+     "translit": "су́лькус биципита́лис медиа́лис",
+     "parts": [
+      [
+       "sulcus",
+       "борозда"
+      ],
+      [
+       "bicipitalis",
+       "двуглавая"
+      ],
+      [
+       "medialis",
+       "медиальная"
+      ]
+     ]
+    },
+    {
+     "id": "sulcus_bicipitalis_lateralis",
+     "lat": "sulcus bicipitalis lateralis",
+     "ru": "латеральная двуглавая борозда",
+     "translit": "су́лькус биципита́лис латэра́лис",
+     "parts": [
+      [
+       "sulcus",
+       "борозда"
+      ],
+      [
+       "bicipitalis",
+       "двуглавая"
+      ],
+      [
+       "lateralis",
+       "латеральная"
+      ]
+     ]
+    },
+    {
+     "id": "aponeurosis_bicipitis",
+     "lat": "aponeurosis musculi bicipitis brachii",
+     "ru": "апоневроз двуглавой мышцы плеча",
+     "translit": "апонэвро́зис му́скули бици́питис бра́хии",
+     "parts": [
+      [
+       "aponeurosis",
+       "апоневроз"
+      ],
+      [
+       "musculi",
+       "мышцы"
+      ],
+      [
+       "bicipitis",
+       "двуглавой"
+      ],
+      [
+       "brachii",
+       "плеча"
+      ]
+     ]
+    },
+    {
+     "id": "fascia_antebrachii",
+     "lat": "fascia antebrachii",
+     "ru": "фасция предплечья",
+     "translit": "фа́сциа антэбра́хии",
+     "parts": [
+      [
+       "fascia",
+       "фасция"
+      ],
+      [
+       "antebrachii",
+       "предплечья"
+      ]
+     ]
+    },
+    {
+     "id": "retinaculum_flexorum",
+     "lat": "retinaculum flexorum",
+     "ru": "удерживатель сухожилий мышц-сгибателей",
+     "translit": "рэтина́кулюм флексо́рум",
+     "parts": [
+      [
+       "retinaculum",
+       "удерживатель"
+      ],
+      [
+       "flexorum",
+       "сгибателей"
+      ]
+     ]
+    },
+    {
+     "id": "retinaculum_extensorum",
+     "lat": "retinaculum extensorum",
+     "ru": "удерживатель сухожилий мышц-разгибателей",
+     "translit": "рэтина́кулюм экстэнзо́рум",
+     "parts": [
+      [
+       "retinaculum",
+       "удерживатель"
+      ],
+      [
+       "extensorum",
+       "разгибателей"
+      ]
+     ]
+    },
+    {
+     "id": "aponeurosis_palmaris",
+     "lat": "aponeurosis palmaris",
+     "ru": "ладонный апоневроз",
+     "translit": "апонэвро́зис пальма́рис",
+     "parts": [
+      [
+       "aponeurosis",
+       "апоневроз"
+      ],
+      [
+       "palmaris",
+       "ладонный"
+      ]
+     ]
+    },
+    {
+     "id": "fasciculi_transversi",
+     "lat": "fasciculi transversi",
+     "ru": "поперечные пучки (ладонного апоневроза)",
+     "translit": "фасци́кули трансвэ́рси",
+     "parts": [
+      [
+       "fasciculi",
+       "пучки"
+      ],
+      [
+       "transversi",
+       "поперечные"
+      ]
+     ]
+    },
+    {
+     "id": "ligamenta_metacarpalia_transversa_superficialia",
+     "lat": "ligamenta metacarpalia transversa superficialia",
+     "ru": "поверхностные поперечные пястные связки",
+     "translit": "лигамэ́нта мэтакарпа́лиа трансвэ́рса супэрфициа́лиа",
+     "parts": [
+      [
+       "ligamenta",
+       "связки"
+      ],
+      [
+       "metacarpalia",
+       "пястные"
+      ],
+      [
+       "transversa",
+       "поперечные"
+      ],
+      [
+       "superficialia",
+       "поверхностные"
+      ]
+     ]
+    }
+   ],
+   "glossary": "<p>Фасции верхней конечности идут сверху вниз непрерывно: дельтовидная и подмышечная → фасция плеча → фасция предплечья → фасции кисти. Они дают межмышечные перегородки между группами мышц, а у запястья утолщаются в удерживатели сухожилий.</p><h2>Плечевой пояс и подмышечная область</h2><ul><li><b>Дельтовидная фасция</b> (fascia deltoidea) покрывает дельтовидную мышцу, отдаёт отростки между её пучками; спереди переходит в грудную фасцию, сзади — в поверхностную фасцию спины, книзу — в фасцию плеча.</li><li><b>Подмышечная фасция</b> (fascia axillaris) — продолжение грудной фасции у нижнего края большой грудной мышцы; вместе с кожей образует дно <b>подмышечной ямки</b> (fossa axillaris) (Привес, с. 202).</li></ul><h2>Плечо</h2><ul><li><b>Фасция плеча</b> (fascia brachii) — тонкая, охватывает мышцы плеча; отдаёт две межмышечные перегородки к краям плечевой кости:<br>• <b>медиальная</b> (septum intermusculare brachii mediale) — между плечевой и трёхглавой мышцами, к гребню над медиальным надмыщелком;<br>• <b>латеральная</b> (septum intermusculare brachii laterale) — между плечевой и трёхглавой, ниже между трёхглавой и плечелучевой, к гребню над латеральным надмыщелком.<br>Перегородки отделяют передние мышцы (сгибатели) от задних (разгибателей).</li><li>По краям двуглавой мышцы — <b>медиальная и латеральная двуглавые борозды</b> (sulci bicipitales); в медиальной — сосудисто-нервный пучок плеча.</li></ul><h2>Предплечье</h2><ul><li>В локтевом сгибе фасция плеча переходит в <b>фасцию предплечья</b> (fascia antebrachii), усиленную <b>апоневрозом двуглавой мышцы плеча</b> (aponeurosis musculi bicipitis brachii).</li><li>Фасция предплечья даёт перегородки между мышцами, прирастает к надмыщелкам и заднему краю локтевой кости.</li><li>На тыле запястья — <b>удерживатель разгибателей</b> (retinaculum extensorum) с 6 каналами для сухожилий разгибателей; на ладонной стороне — <b>удерживатель сгибателей</b> (retinaculum flexorum), превращающий борозду запястья в канал запястья.</li></ul><h2>Кисть</h2><ul><li><b>Ладонный апоневроз</b> (aponeurosis palmaris) — треугольное утолщение фасции в середине ладони, продолжение сухожилия длинной ладонной мышцы; вершина на удерживателе сгибателей, основание делится на 4 пучка к пальцам, между ними — <b>поперечные пучки</b> (fasciculi transversi).</li><li>По бокам апоневроз переходит в тонкие фасции тенара и гипотенара; от его краёв вглубь идут перегородки к глубокой фасции ладони (на межкостных мышцах) — так образуется ложе для сухожилий сгибателей и червеобразных мышц.</li><li>На пальцах волокна апоневроза участвуют в <b>фиброзных влагалищах пальцев</b> (vaginae fibrosae digitorum manus) с кольцевой и крестообразной частями (карточка Сапина 26).</li><li>На тыле кисти — <b>тыльная фасция кисти</b> (fascia dorsalis manus), срастается с надкостницей пястных костей (Привес, с. 233–234).</li></ul><p class=\"age-src\">Привес, «Анатомия человека», с. 202, 233–236; рисунки — атлас Синельникова, т. 1, рис. 304, 354, 366, 368–369 (латинские подписи заменены номерами), и карточки Сапина «Миология» №24, 25, 28.</p>",
+   "images": [
+    {
+     "id": "my_fasc_up_limb",
+     "label": "Мышцы и фасции верхней конечности, вид спереди (Синельников, рис. 354)",
+     "src": "my_fasc_up_limb_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "fascia_axillaris",
+       "x": 63.8,
+       "y": 21.4,
+       "r": 4.0,
+       "n": "1"
+      },
+      {
+       "term": "fossa_axillaris",
+       "x": 59.2,
+       "y": 27.0,
+       "r": 4.0,
+       "n": "2"
+      },
+      {
+       "term": "fascia_brachii",
+       "x": 30.3,
+       "y": 36.3,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "sulcus_bicipitalis_medialis",
+       "x": 57.9,
+       "y": 37.8,
+       "r": 4.0,
+       "n": "4"
+      },
+      {
+       "term": "aponeurosis_bicipitis",
+       "x": 35.6,
+       "y": 54.7,
+       "r": 4.0,
+       "n": "5"
+      },
+      {
+       "term": "fascia_antebrachii",
+       "x": 59.2,
+       "y": 62.1,
+       "r": 4.0,
+       "n": "6"
+      },
+      {
+       "term": "aponeurosis_palmaris",
+       "x": 52.1,
+       "y": 85.2,
+       "r": 4.0,
+       "n": "7"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_trunk",
+     "label": "Фасции груди и плеча, вид спереди (Синельников, рис. 304)",
+     "src": "my_fasc_up_trunk_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "fascia_pectoralis",
+       "x": 72.0,
+       "y": 33.1,
+       "r": 4.0,
+       "n": "1"
+      },
+      {
+       "term": "fossa_axillaris",
+       "x": 35.6,
+       "y": 52.1,
+       "r": 4.0,
+       "n": "2"
+      },
+      {
+       "term": "fascia_brachii",
+       "x": 87.0,
+       "y": 51.6,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "aponeurosis_bicipitis",
+       "x": 35.2,
+       "y": 63.3,
+       "r": 4.0,
+       "n": "4"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_armcut",
+     "label": "Фасция плеча на поперечном распиле (Синельников, рис. 366)",
+     "src": "my_fasc_up_armcut_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "fascia_brachii",
+       "x": 60.5,
+       "y": 34.7,
+       "r": 4.0,
+       "n": "1"
+      },
+      {
+       "term": "sulcus_bicipitalis_medialis",
+       "x": 66.7,
+       "y": 46.6,
+       "r": 4.0,
+       "n": "2"
+      },
+      {
+       "term": "sulcus_bicipitalis_lateralis",
+       "x": 21.6,
+       "y": 56.7,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "septum_brachii_mediale",
+       "x": 76.7,
+       "y": 61.8,
+       "r": 4.0,
+       "n": "4"
+      },
+      {
+       "term": "septum_brachii_laterale",
+       "x": 21.8,
+       "y": 65.7,
+       "r": 4.0,
+       "n": "5"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_forearm",
+     "label": "Фасция предплечья и ладонный апоневроз (Синельников, рис. 368–369)",
+     "src": "my_fasc_up_forearm_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "fascia_brachii",
+       "x": 45.2,
+       "y": 27.8,
+       "r": 4.0,
+       "n": "1"
+      },
+      {
+       "term": "aponeurosis_bicipitis",
+       "x": 47.5,
+       "y": 38.3,
+       "r": 4.0,
+       "n": "2"
+      },
+      {
+       "term": "aponeurosis_bicipitis",
+       "x": 55.9,
+       "y": 38.5,
+       "r": 4.0,
+       "n": "2"
+      },
+      {
+       "term": "fascia_antebrachii",
+       "x": 20.3,
+       "y": 68.9,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "fascia_antebrachii",
+       "x": 46.1,
+       "y": 42.0,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "fascia_antebrachii",
+       "x": 83.4,
+       "y": 67.5,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
+       "term": "aponeurosis_palmaris",
+       "x": 86.1,
+       "y": 77.6,
+       "r": 4.0,
+       "n": "4"
+      },
+      {
+       "term": "fasciculi_transversi",
+       "x": 86.1,
+       "y": 80.5,
+       "r": 4.0,
+       "n": "5"
+      },
+      {
+       "term": "ligamenta_metacarpalia_transversa_superficialia",
+       "x": 52.6,
+       "y": 84.7,
+       "r": 4.0,
+       "n": "6"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_c24",
+     "label": "Фасция предплечья и ладонный апоневроз (карточка Сапина 24)",
+     "src": "my_fasc_up_c24_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "fascia_antebrachii",
+       "x": 58.4,
+       "y": 66.1,
+       "r": 4.0,
+       "n": "5"
+      },
+      {
+       "term": "aponeurosis_palmaris",
+       "x": 61.0,
+       "y": 76.2,
+       "r": 4.0,
+       "n": "7"
+      },
+      {
+       "term": "ligamenta_metacarpalia_transversa_superficialia",
+       "x": 40.0,
+       "y": 84.3,
+       "r": 4.0,
+       "n": "8"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_c25",
+     "label": "Удерживатель сгибателей (карточка Сапина 25)",
+     "src": "my_fasc_up_c25_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "retinaculum_flexorum",
+       "x": 59.3,
+       "y": 71.0,
+       "r": 4.0,
+       "n": "6"
+      }
+     ]
+    },
+    {
+     "id": "my_fasc_up_c28",
+     "label": "Удерживатель разгибателей, каналы вскрыты (карточка Сапина 28)",
+     "src": "my_fasc_up_c28_card",
+     "w": 610,
+     "h": 870,
+     "hotspots": [
+      {
+       "term": "retinaculum_extensorum",
+       "x": 59.0,
+       "y": 66.8,
+       "r": 4.0,
+       "n": "7"
+      }
+     ]
+    }
+   ]
   }
  ]
 });

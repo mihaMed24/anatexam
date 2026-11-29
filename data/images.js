@@ -94,5 +94,18 @@ const IMAGES = {
   "my_hand_palm_card": "img/my_hand_palm_card.webp",
   "my_hand_interossei_card": "img/my_hand_interossei_card.webp",
   "my_topo_posterior_card": "img/my_topo_posterior_card.webp",
-  "my_topo_anterior_card": "img/my_topo_anterior_card.webp"
+  "my_topo_anterior_card": "img/my_topo_anterior_card.webp",
+  "my_fasc_neck_side_card": "img/my_fasc_neck_side_card.webp",
+  "my_fasc_neck_cut_card": "img/my_fasc_neck_cut_card.webp",
+  "my_fasc_trunk_front_card": "img/my_fasc_trunk_front_card.webp",
+  "my_fasc_trunk_inside_card": "img/my_fasc_trunk_inside_card.webp",
+  "my_fasc_back_cut_card": "img/my_fasc_back_cut_card.webp",
+  "my_fasc_rectus_card": "img/my_fasc_rectus_card.webp",
+  "my_fasc_up_limb_card": "img/my_fasc_up_limb_card.webp",
+  "my_fasc_up_trunk_card": "img/my_fasc_up_trunk_card.webp",
+  "my_fasc_up_armcut_card": "img/my_fasc_up_armcut_card.webp",
+  "my_fasc_up_forearm_card": "img/my_fasc_up_forearm_card.webp",
+  "my_fasc_up_c24_card": "img/my_fasc_up_c24_card.webp",
+  "my_fasc_up_c25_card": "img/my_fasc_up_c25_card.webp",
+  "my_fasc_up_c28_card": "img/my_fasc_up_c28_card.webp"
 };

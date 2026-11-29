@@ -678,8 +678,8 @@ const ARTHRO_GROUPS = [
   { id: 'a_all', title: 'Артрология целиком', icon: '🔗', desc: 'все соединения — для обзорного занятия', sections: ['jgeneral', 'jaxial', 'jupper', 'jlower'], hidden: true },
 ];
 const MYO_GROUPS = [
-  { id: 'm_trunk', title: 'Мышцы туловища и шеи', icon: '🏋️', desc: 'спина, живот, паховый канал, шея', sections: ['mytrunk'] },
-  { id: 'm_upper', title: 'Мышцы верхней конечности', icon: '💪', desc: 'плечевой пояс, плечо, предплечье, кисть', sections: ['myupper'] },
+  { id: 'm_trunk', title: 'Мышцы туловища и шеи', icon: '🏋️', desc: 'спина, живот, паховый канал, шея, фасции', sections: ['mytrunk'] },
+  { id: 'm_upper', title: 'Мышцы верхней конечности', icon: '💪', desc: 'плечевой пояс, плечо, предплечье, кисть, фасции', sections: ['myupper'] },
 ];
 const ALL_GROUPS = SKELETON_GROUPS.concat(ARTHRO_GROUPS, MYO_GROUPS);
 function isMuscleTopic(topicId) { return /^m_/.test(topicId || ''); }
@@ -766,7 +766,7 @@ function renderHub(topicId) {
         <div class="mode-emoji">📖</div>
         <div class="mode-body">
           <div class="mode-title">Справочник</div>
-          <div class="mode-desc">${isJointTopic(topicId) ? 'Всё о соединении: строение, форма, оси, связки, клиника' : isMuscleTopic(topicId) ? 'Начало, прикрепление, функция и иннервация каждой мышцы — таблицей' : 'Всё о кости кратко, как энциклопедическая статья'}</div>
+          <div class="mode-desc">${isJointTopic(topicId) ? 'Всё о соединении: строение, форма, оси, связки, клиника' : isMuscleTopic(topicId) ? (/^m_fasc/.test(topicId) ? 'Строение фасций, листки, влагалища и пространства — по Привесу' : 'Начало, прикрепление, функция и иннервация каждой мышцы — таблицей') : 'Всё о кости кратко, как энциклопедическая статья'}</div>
         </div>
       </div>
       ${AXJ.some(j => j.tp === topicId) ? `<div class="mode-card glossary-card" onclick="axStart('topic', ${JSON.stringify(AXJ.filter(j => j.tp === topicId).map(j => j.id)).replace(/"/g, "'")})">
@@ -787,7 +787,7 @@ function renderHub(topicId) {
         <div class="mode-emoji">🗣️</div>
         <div class="mode-body">
           <div class="mode-title">Сценарий ответа <span class="new-badge">новое</span></div>
-          <div class="mode-desc">${isJointTopic(topicId) ? 'Как рассказать соединение по шагам: кости, форма, капсула, связки, движения' : isMuscleTopic(topicId) ? 'Как рассказать мышцы по шагам: начало, прикрепление, функция, иннервация' : 'Как рассказать кость по шагам — по Привесу'}</div>
+          <div class="mode-desc">${isJointTopic(topicId) ? 'Как рассказать соединение по шагам: кости, форма, капсула, связки, движения' : isMuscleTopic(topicId) ? (/^m_fasc/.test(topicId) ? 'Как рассказать фасции по шагам: листки, где крепятся, что образуют' : 'Как рассказать мышцы по шагам: начало, прикрепление, функция, иннервация') : 'Как рассказать кость по шагам — по Привесу'}</div>
         </div>
       </div>` : ''}
     </div></div>`;
@@ -4917,7 +4917,7 @@ function scnImageFor(topic, ids) {
 function renderScenarioIntro(topicId) {
   const topic = findTopic(topicId), sc = scenarioOf(topicId);
   let html = renderTopbar() + backRow(topic.title, { screen: 'hub', topicId });
-  html += `<div class="hub-header"><h1>🗣️ Сценарий ответа</h1><div class="hub-latin">${topic.title} — ${isJointTopic(topicId) ? (topicId === 'j_general' ? 'общий план ответа о соединениях' : 'как рассказать соединение: кости → форма → капсула → связки → движения') : isMuscleTopic(topicId) ? 'как рассказать мышцу: начало → прикрепление → функция → иннервация' : 'как рассказать кость: ' + (scnIsLimb(topicId) ? 'от проксимального конца к дистальному' : 'название и положение, затем по частям')}, ${sc.steps.length} шагов</div></div>
+  html += `<div class="hub-header"><h1>🗣️ Сценарий ответа</h1><div class="hub-latin">${topic.title} — ${isJointTopic(topicId) ? (topicId === 'j_general' ? 'общий план ответа о соединениях' : 'как рассказать соединение: кости → форма → капсула → связки → движения') : isMuscleTopic(topicId) ? (/^m_fasc/.test(topicId) ? 'как рассказать фасции: листки → где крепятся → что образуют' : 'как рассказать мышцу: начало → прикрепление → функция → иннервация') : 'как рассказать кость: ' + (scnIsLimb(topicId) ? 'от проксимального конца к дистальному' : 'название и положение, затем по частям')}, ${sc.steps.length} шагов</div></div>
     <div class="mode-grid">
       <div class="mode-card" onclick="scnStart('${topicId}','read')"><div class="mode-emoji">📖</div>
         <div class="mode-body"><div class="mode-title">Смотреть</div><div class="mode-desc">Листай шаги как конспект ответа — на карточке подсвечивается, о чём речь</div></div></div>
