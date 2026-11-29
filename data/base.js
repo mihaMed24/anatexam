@@ -342,7 +342,16 @@ CONTENT.base = {
     {"id": "l_distalis", "lat": "distalis", "dict": "distalis, e", "ru": "дистальный", "translit": "диста́лис"},
     {"id": "l_dorsalis", "lat": "dorsalis", "dict": "dorsalis, e", "ru": "тыльный (дорсальный)", "translit": "дорса́лис"},
     {"id": "l_palmaris", "lat": "palmaris", "dict": "palmaris, e", "ru": "ладонный", "translit": "пальма́рис"},
-    {"id": "l_plantaris", "lat": "plantaris", "dict": "plantaris, e", "ru": "подошвенный", "translit": "плянта́рис"}
+    {"id": "l_plantaris", "lat": "plantaris", "dict": "plantaris, e", "ru": "подошвенный", "translit": "плянта́рис"},
+    {"id": "brachium", "lat": "brachium", "dict": "brachium, i n", "ru": "плечо", "translit": "бра́хиум"},
+    {"id": "antebrachium", "lat": "antebrachium", "dict": "antebrachium, i n", "ru": "предплечье", "translit": "антэбра́хиум"},
+    {"id": "cubitus", "lat": "cubitus", "dict": "cubitus, i m", "ru": "локоть", "translit": "ку́битус"},
+    {"id": "manus", "lat": "manus", "dict": "manus, us f", "ru": "кисть", "translit": "ма́нус"},
+    {"id": "digitus", "lat": "digitus", "dict": "digitus, i m", "ru": "палец", "translit": "ди́гитус"},
+    {"id": "pollex", "lat": "pollex", "dict": "pollex, icis m", "ru": "большой палец кисти", "translit": "по́ллекс"},
+    {"id": "index", "lat": "index", "dict": "index, icis m", "ru": "указательный палец", "translit": "и́ндекс"},
+    {"id": "minimus", "lat": "minimus", "dict": "minimus, a, um", "ru": "наименьший (digitus minimus — мизинец)", "translit": "ми́нимус"},
+    {"id": "axilla", "lat": "axilla", "dict": "axilla, ae f", "ru": "подмышка", "translit": "акси́лля"}
    ],
    "emoji": "🦾"
   },
@@ -423,7 +432,26 @@ CONTENT.base = {
     {"id": "pronator", "lat": "pronator", "dict": "pronator, oris m", "ru": "пронатор", "translit": "прона́тор"},
     {"id": "intermuscularis", "lat": "intermuscularis", "dict": "intermuscularis, e", "ru": "межмышечный", "translit": "интэрмускуля́рис"},
     {"id": "cubitalis", "lat": "cubitalis", "dict": "cubitalis, e", "ru": "локтевой", "translit": "кубита́лис"},
-    {"id": "subscapularis", "lat": "subscapularis", "dict": "subscapularis, e", "ru": "подлопаточный", "translit": "субскапуля́рис"}
+    {"id": "subscapularis", "lat": "subscapularis", "dict": "subscapularis, e", "ru": "подлопаточный", "translit": "субскапуля́рис"},
+    {"id": "flexor", "lat": "flexor", "dict": "flexor, oris m", "ru": "сгибатель", "translit": "фле́ксор"},
+    {"id": "extensor", "lat": "extensor", "dict": "extensor, oris m", "ru": "разгибатель", "translit": "экстэ́нзор"},
+    {"id": "abductor", "lat": "abductor", "dict": "abductor, oris m", "ru": "отводящая мышца", "translit": "абду́ктор"},
+    {"id": "adductor", "lat": "adductor", "dict": "adductor, oris m", "ru": "приводящая мышца", "translit": "адду́ктор"},
+    {"id": "supinator", "lat": "supinator", "dict": "supinator, oris m", "ru": "супинатор", "translit": "супина́тор"},
+    {"id": "opponens", "lat": "opponens", "dict": "opponens, entis", "ru": "противопоставляющий", "translit": "оппо́нэнс"},
+    {"id": "quadratus", "lat": "quadratus", "dict": "quadratus, a, um", "ru": "квадратный", "translit": "квадра́тус"},
+    {"id": "radialis", "lat": "radialis", "dict": "radialis, e", "ru": "лучевой", "translit": "радиа́лис"},
+    {"id": "ulnaris", "lat": "ulnaris", "dict": "ulnaris, e", "ru": "локтевой (относящийся к локтевой кости)", "translit": "ульна́рис"},
+    {"id": "humeroulnaris", "lat": "humeroulnaris", "dict": "humeroulnaris, e", "ru": "плечелоктевой", "translit": "хумэроульна́рис"},
+    {"id": "lumbricalis", "lat": "lumbricalis", "dict": "lumbricalis, e", "ru": "червеобразный", "translit": "люмбрика́лис"},
+    {"id": "metacarpalis", "lat": "metacarpalis", "dict": "metacarpalis, e", "ru": "пястный", "translit": "мэтакарпа́лис"},
+    {"id": "intertendineus", "lat": "intertendineus", "dict": "intertendineus, a, um", "ru": "межсухожильный", "translit": "интэртэнди́нэус"},
+    {"id": "connexus", "lat": "connexus", "dict": "connexus, us m", "ru": "соединение", "translit": "конне́ксус"},
+    {"id": "thenar", "lat": "thenar", "dict": "thenar, aris n", "ru": "возвышение большого пальца", "translit": "тэ́нар"},
+    {"id": "hypothenar", "lat": "hypothenar", "dict": "hypothenar, aris n", "ru": "возвышение мизинца", "translit": "гипотэ́нар"},
+    {"id": "trilaterus", "lat": "trilaterus", "dict": "trilaterus, a, um", "ru": "трёхсторонний", "translit": "трилятэ́рус"},
+    {"id": "quadrilaterus", "lat": "quadrilaterus", "dict": "quadrilaterus, a, um", "ru": "четырёхсторонний", "translit": "квадрилятэ́рус"},
+    {"id": "axillaris", "lat": "axillaris", "dict": "axillaris, e", "ru": "подмышечный", "translit": "аксилля́рис"}
    ]
   },
   {

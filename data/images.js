@@ -85,5 +85,14 @@ const IMAGES = {
   "my_abd_inner_card": "img/my_abd_inner_card.webp",
   "my_neck_superficial_card": "img/my_neck_superficial_card.webp",
   "my_neck_hyoid_card": "img/my_neck_hyoid_card.webp",
-  "my_neck_deep_card": "img/my_neck_deep_card.webp"
+  "my_neck_deep_card": "img/my_neck_deep_card.webp",
+  "my_forearm_ant1_card": "img/my_forearm_ant1_card.webp",
+  "my_forearm_ant2_card": "img/my_forearm_ant2_card.webp",
+  "my_forearm_ant3_card": "img/my_forearm_ant3_card.webp",
+  "my_forearm_post1_card": "img/my_forearm_post1_card.webp",
+  "my_forearm_post2_card": "img/my_forearm_post2_card.webp",
+  "my_hand_palm_card": "img/my_hand_palm_card.webp",
+  "my_hand_interossei_card": "img/my_hand_interossei_card.webp",
+  "my_topo_posterior_card": "img/my_topo_posterior_card.webp",
+  "my_topo_anterior_card": "img/my_topo_anterior_card.webp"
 };
