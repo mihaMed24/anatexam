@@ -3883,56 +3883,56 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "platysma",
-       "x": 56.9,
+       "x": 41.0,
        "y": 88.3,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "platysma",
-       "x": 77.7,
+       "x": 77.4,
        "y": 32.4,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "fascia_cervicalis",
-       "x": 16.4,
+       "x": 16.7,
        "y": 36.4,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_cervicalis",
-       "x": 17.4,
+       "x": 17.5,
        "y": 62.9,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "lamina_pretrachealis",
-       "x": 26.9,
+       "x": 27.2,
        "y": 52.0,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "lamina_superficialis_cervicalis",
-       "x": 73.4,
+       "x": 73.1,
        "y": 57.4,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "spatium_suprasternale",
-       "x": 73.4,
+       "x": 73.1,
        "y": 82.9,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "fascia_clavipectoralis",
-       "x": 61.1,
+       "x": 60.8,
        "y": 86.3,
        "r": 4.0,
        "n": "6"
@@ -3949,48 +3949,48 @@ CONTENT.sections.push({
       {
        "term": "spatium_suprasternale",
        "x": 41.6,
-       "y": 27.9,
+       "y": 27.0,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "spatium_previscerale",
-       "x": 57.5,
-       "y": 28.9,
+       "x": 71.0,
+       "y": 29.0,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "lamina_superficialis_cervicalis",
-       "x": 69.7,
+       "x": 69.5,
        "y": 34.0,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "lamina_prevertebralis",
-       "x": 36.2,
+       "x": 36.4,
        "y": 34.3,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "platysma",
-       "x": 30.8,
+       "x": 31.0,
        "y": 36.6,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "lamina_pretrachealis",
-       "x": 26.4,
+       "x": 26.7,
        "y": 39.8,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "vagina_carotica",
-       "x": 23.4,
+       "x": 23.6,
        "y": 44.4,
        "r": 4.0,
        "n": "7"
@@ -4006,42 +4006,42 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "platysma",
-       "x": 67.4,
+       "x": 67.2,
        "y": 29.8,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "fascia_pectoralis",
-       "x": 72.0,
+       "x": 71.6,
        "y": 33.1,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "aponeurosis_obliqui_externi",
-       "x": 77.9,
+       "x": 77.5,
        "y": 71.6,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "linea_alba",
-       "x": 34.9,
+       "x": 35.2,
        "y": 73.9,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "ligamentum_inguinale",
-       "x": 34.6,
+       "x": 34.8,
        "y": 78.2,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "fascia_lata",
-       "x": 79.0,
+       "x": 78.7,
        "y": 77.6,
        "r": 4.0,
        "n": "6"
@@ -4057,42 +4057,42 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_endothoracica",
-       "x": 31.1,
+       "x": 24.8,
        "y": 26.6,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "vagina_recti_lamina_posterior",
-       "x": 26.4,
+       "x": 26.7,
        "y": 56.9,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_transversalis",
-       "x": 72.3,
+       "x": 72.0,
        "y": 55.7,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "anulus_umbilicalis",
-       "x": 72.6,
+       "x": 72.5,
        "y": 59.3,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "linea_alba",
-       "x": 71.5,
+       "x": 71.3,
        "y": 63.8,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "adminiculum_lineae_albae",
-       "x": 66.6,
+       "x": 66.4,
        "y": 80.5,
        "r": 4.0,
        "n": "6"
@@ -4108,49 +4108,49 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_thoracolumbalis_superficialis",
-       "x": 46.4,
+       "x": 57.4,
        "y": 26.7,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "fascia_thoracolumbalis_profunda",
-       "x": 43.8,
+       "x": 33.3,
        "y": 31.4,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_transversalis",
-       "x": 51.0,
+       "x": 33.9,
        "y": 56.9,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "vagina_recti_lamina_posterior",
-       "x": 48.9,
+       "x": 62.5,
        "y": 69.4,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "fascia_superficialis",
-       "x": 21.0,
+       "x": 21.3,
        "y": 73.9,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "vagina_recti_lamina_anterior",
-       "x": 51.5,
+       "x": 38.2,
        "y": 81.3,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "linea_alba",
-       "x": 64.9,
+       "x": 69.7,
        "y": 81.8,
        "r": 4.0,
        "n": "7"
@@ -4166,84 +4166,84 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "vagina_recti_lamina_anterior",
-       "x": 46.1,
-       "y": 38.5,
+       "x": 47.7,
+       "y": 38.9,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "linea_alba",
-       "x": 42.6,
-       "y": 41.6,
+       "x": 33.8,
+       "y": 41.7,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "aponeurosis_obliqui_externi",
-       "x": 63.6,
-       "y": 40.3,
-       "r": 4.0,
-       "n": "3"
-      },
-      {
-       "term": "aponeurosis_obliqui_externi",
-       "x": 70.3,
+       "x": 70.0,
        "y": 62.0,
        "r": 4.0,
        "n": "3"
       },
       {
+       "term": "aponeurosis_obliqui_externi",
+       "x": 73.9,
+       "y": 40.3,
+       "r": 4.0,
+       "n": "3"
+      },
+      {
        "term": "aponeurosis_obliqui_interni",
-       "x": 73.3,
+       "x": 83.4,
        "y": 44.3,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "vagina_recti_lamina_posterior",
-       "x": 42.8,
+       "x": 50.8,
        "y": 56.1,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "fascia_transversalis",
-       "x": 28.5,
+       "x": 19.8,
        "y": 87.6,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "fascia_transversalis",
-       "x": 37.7,
+       "x": 20.5,
        "y": 53.4,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "fascia_transversalis",
-       "x": 49.2,
+       "x": 48.9,
        "y": 72.3,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "peritoneum_parietale",
-       "x": 29.3,
+       "x": 20.2,
        "y": 56.2,
        "r": 4.0,
        "n": "7"
       },
       {
        "term": "peritoneum_parietale",
-       "x": 36.1,
+       "x": 26.9,
        "y": 71.7,
        "r": 4.0,
        "n": "7"
       },
       {
        "term": "peritoneum_parietale",
-       "x": 36.1,
+       "x": 27.0,
        "y": 89.8,
        "r": 4.0,
        "n": "7"
