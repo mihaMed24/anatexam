@@ -3997,49 +3997,49 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_axillaris",
-       "x": 63.8,
+       "x": 63.4,
        "y": 21.4,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "fossa_axillaris",
-       "x": 59.2,
+       "x": 59.0,
        "y": 27.0,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_brachii",
-       "x": 30.3,
+       "x": 30.7,
        "y": 36.3,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "sulcus_bicipitalis_medialis",
-       "x": 57.9,
+       "x": 57.5,
        "y": 37.8,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "aponeurosis_bicipitis",
-       "x": 35.6,
+       "x": 35.9,
        "y": 54.7,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "fascia_antebrachii",
-       "x": 59.2,
+       "x": 59.0,
        "y": 62.1,
        "r": 4.0,
        "n": "6"
       },
       {
        "term": "aponeurosis_palmaris",
-       "x": 52.1,
+       "x": 51.8,
        "y": 85.2,
        "r": 4.0,
        "n": "7"
@@ -4055,28 +4055,28 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_pectoralis",
-       "x": 72.0,
+       "x": 71.6,
        "y": 33.1,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "fossa_axillaris",
-       "x": 35.6,
+       "x": 35.7,
        "y": 52.1,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_brachii",
-       "x": 87.0,
+       "x": 86.7,
        "y": 51.6,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "aponeurosis_bicipitis",
-       "x": 35.2,
+       "x": 23.0,
        "y": 63.3,
        "r": 4.0,
        "n": "4"
@@ -4092,35 +4092,35 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_brachii",
-       "x": 60.5,
+       "x": 60.2,
        "y": 34.7,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "sulcus_bicipitalis_medialis",
-       "x": 66.7,
+       "x": 66.6,
        "y": 46.6,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "sulcus_bicipitalis_lateralis",
-       "x": 21.6,
+       "x": 21.8,
        "y": 56.7,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "septum_brachii_mediale",
-       "x": 76.7,
+       "x": 76.6,
        "y": 61.8,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "septum_brachii_laterale",
-       "x": 21.8,
+       "x": 22.1,
        "y": 65.7,
        "r": 4.0,
        "n": "5"
@@ -4136,63 +4136,63 @@ CONTENT.sections.push({
      "hotspots": [
       {
        "term": "fascia_brachii",
-       "x": 45.2,
+       "x": 34.9,
        "y": 27.8,
        "r": 4.0,
        "n": "1"
       },
       {
        "term": "aponeurosis_bicipitis",
-       "x": 47.5,
+       "x": 39.0,
        "y": 38.3,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "aponeurosis_bicipitis",
-       "x": 55.9,
+       "x": 62.8,
        "y": 38.5,
        "r": 4.0,
        "n": "2"
       },
       {
        "term": "fascia_antebrachii",
-       "x": 20.3,
+       "x": 20.7,
        "y": 68.9,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "fascia_antebrachii",
-       "x": 46.1,
+       "x": 39.0,
        "y": 42.0,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "fascia_antebrachii",
-       "x": 83.4,
+       "x": 83.1,
        "y": 67.5,
        "r": 4.0,
        "n": "3"
       },
       {
        "term": "aponeurosis_palmaris",
-       "x": 86.1,
+       "x": 85.9,
        "y": 77.6,
        "r": 4.0,
        "n": "4"
       },
       {
        "term": "fasciculi_transversi",
-       "x": 86.1,
+       "x": 85.9,
        "y": 80.5,
        "r": 4.0,
        "n": "5"
       },
       {
        "term": "ligamenta_metacarpalia_transversa_superficialia",
-       "x": 52.6,
+       "x": 59.8,
        "y": 84.7,
        "r": 4.0,
        "n": "6"
