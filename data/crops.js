@@ -84,5 +84,14 @@ CONTENT.crops = {
  "my_abd_inner_card": {"x": 20, "y": 12, "w": 62, "h": 68},
  "my_neck_superficial_card": {"x": 18, "y": 18, "w": 68, "h": 58},
  "my_neck_hyoid_card": {"x": 10, "y": 17, "w": 78, "h": 70},
- "my_neck_deep_card": {"x": 18, "y": 17, "w": 64, "h": 67}
+ "my_neck_deep_card": {"x": 18, "y": 17, "w": 64, "h": 67},
+ "my_forearm_ant1_card": {"x": 28, "y": 17, "w": 46, "h": 71},
+ "my_forearm_ant2_card": {"x": 30, "y": 17, "w": 42, "h": 68},
+ "my_forearm_ant3_card": {"x": 28, "y": 20, "w": 44, "h": 67},
+ "my_forearm_post1_card": {"x": 13, "y": 25, "w": 72, "h": 64},
+ "my_forearm_post2_card": {"x": 30, "y": 17, "w": 38, "h": 69},
+ "my_hand_palm_card": {"x": 13, "y": 19, "w": 66, "h": 66},
+ "my_hand_interossei_card": {"x": 9, "y": 18, "w": 77, "h": 70},
+ "my_topo_posterior_card": {"x": 8, "y": 16, "w": 76, "h": 72},
+ "my_topo_anterior_card": {"x": 8, "y": 16, "w": 76, "h": 72}
 };
