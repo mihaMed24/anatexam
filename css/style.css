@@ -43,7 +43,7 @@
     padding: 10px 16px; box-shadow: 0 2px 10px rgba(0,0,0,.18);
     gap: 10px;
   }
-  .topbar .brand { display:flex; align-items:center; gap:8px; font-family: Georgia, serif; font-weight:700; font-size:16px; }
+  .topbar .brand { cursor:pointer; display:flex; align-items:center; gap:8px; font-family: Georgia, serif; font-weight:700; font-size:16px; }
   .stat-chip.profile-chip { cursor:pointer; background: rgba(244,241,232,0.12); padding: 4px 9px; border-radius: 20px; transition: background .15s ease; }
   .stat-chip.profile-chip:hover { background: rgba(244,241,232,0.22); }
   @media (max-width: 380px) {

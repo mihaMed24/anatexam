@@ -367,7 +367,7 @@ function renderTopbar() {
   const active = getActiveProfile() || 'Гость';
   return `
     <div class="topbar">
-      <div class="brand">🦴<span class="brand-text"> АнатЭкзам</span></div>
+      <div class="brand" role="link" tabindex="0" title="На главную" onclick="goTo({screen:'map'})" onkeydown="if(event.key==='Enter')goTo({screen:'map'})">🦴<span class="brand-text"> АнатЭкзам</span></div>
       <div class="stats">
         <div class="stat-chip profile-chip" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({screen:'profile'}))})'>👤 ${escapeHtml(active)}</div>
         <div class="stat-chip streak-chip">🔥 ${PROGRESS.streak}</div>
