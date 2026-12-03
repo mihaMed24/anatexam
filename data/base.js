@@ -351,7 +351,12 @@ CONTENT.base = {
     {"id": "pollex", "lat": "pollex", "dict": "pollex, icis m", "ru": "большой палец кисти", "translit": "по́ллекс"},
     {"id": "index", "lat": "index", "dict": "index, icis m", "ru": "указательный палец", "translit": "и́ндекс"},
     {"id": "minimus", "lat": "minimus", "dict": "minimus, a, um", "ru": "наименьший (digitus minimus — мизинец)", "translit": "ми́нимус"},
-    {"id": "axilla", "lat": "axilla", "dict": "axilla, ae f", "ru": "подмышка", "translit": "акси́лля"}
+    {"id": "axilla", "lat": "axilla", "dict": "axilla, ae f", "ru": "подмышка", "translit": "акси́лля"},
+    {"id": "crus", "lat": "crus", "dict": "crus, cruris n", "ru": "голень", "translit": "крус"},
+    {"id": "pes", "lat": "pes", "dict": "pes, pedis m", "ru": "стопа", "translit": "пэс"},
+    {"id": "planta", "lat": "planta", "dict": "planta, ae f", "ru": "подошва", "translit": "пла́нта"},
+    {"id": "sura", "lat": "sura", "dict": "sura, ae f", "ru": "икра (голени)", "translit": "су́ра"},
+    {"id": "hallux", "lat": "hallux", "dict": "hallux, ucis m", "ru": "большой палец стопы", "translit": "ха́ллюкс"}
    ],
    "emoji": "🦾"
   },
@@ -451,7 +456,32 @@ CONTENT.base = {
     {"id": "hypothenar", "lat": "hypothenar", "dict": "hypothenar, aris n", "ru": "возвышение мизинца", "translit": "гипотэ́нар"},
     {"id": "trilaterus", "lat": "trilaterus", "dict": "trilaterus, a, um", "ru": "трёхсторонний", "translit": "трилятэ́рус"},
     {"id": "quadrilaterus", "lat": "quadrilaterus", "dict": "quadrilaterus, a, um", "ru": "четырёхсторонний", "translit": "квадрилятэ́рус"},
-    {"id": "axillaris", "lat": "axillaris", "dict": "axillaris, e", "ru": "подмышечный", "translit": "аксилля́рис"}
+    {"id": "axillaris", "lat": "axillaris", "dict": "axillaris, e", "ru": "подмышечный", "translit": "аксилля́рис"},
+    {"id": "psoas", "lat": "psoas", "dict": "psoas, ae m", "ru": "поясничная мышца", "translit": "псо́ас"},
+    {"id": "iliopsoas", "lat": "iliopsoas", "dict": "iliopsoas, ae m", "ru": "подвздошно-поясничная мышца", "translit": "илиопсо́ас"},
+    {"id": "piriformis", "lat": "piriformis", "dict": "piriformis, e", "ru": "грушевидный", "translit": "пирифо́рмис"},
+    {"id": "gemellus", "lat": "gemellus", "dict": "gemellus, a, um", "ru": "близнецовый", "translit": "гэмэ́ллюс"},
+    {"id": "tensor", "lat": "tensor", "dict": "tensor, oris m", "ru": "напрягатель", "translit": "тэ́нзор"},
+    {"id": "latus", "lat": "latus", "dict": "latus, a, um", "ru": "широкий", "translit": "ля́тус"},
+    {"id": "tractus", "lat": "tractus", "dict": "tractus, us m", "ru": "тракт, путь", "translit": "тра́ктус"},
+    {"id": "iliotibialis", "lat": "iliotibialis", "dict": "iliotibialis, e", "ru": "подвздошно-большеберцовый", "translit": "илиотибиа́лис"},
+    {"id": "vastus", "lat": "vastus", "dict": "vastus, a, um", "ru": "широкий, обширный", "translit": "ва́стус"},
+    {"id": "gastrocnemius", "lat": "gastrocnemius", "dict": "gastrocnemius, a, um", "ru": "икроножный", "translit": "гастрокнэ́миус"},
+    {"id": "soleus", "lat": "soleus", "dict": "soleus, a, um", "ru": "камбаловидный", "translit": "со́лэус"},
+    {"id": "tibialis", "lat": "tibialis", "dict": "tibialis, e", "ru": "большеберцовый", "translit": "тибиа́лис"},
+    {"id": "peroneus", "lat": "peroneus", "dict": "peroneus (fibularis), a, um", "ru": "малоберцовый", "translit": "пэронэ́ус"},
+    {"id": "semimembranosus", "lat": "semimembranosus", "dict": "semimembranosus, a, um", "ru": "полуперепончатый", "translit": "сэмимэмбрано́зус"},
+    {"id": "semitendinosus", "lat": "semitendinosus", "dict": "semitendinosus, a, um", "ru": "полусухожильный", "translit": "сэмитэндино́зус"},
+    {"id": "gracilis", "lat": "gracilis", "dict": "gracilis, e", "ru": "тонкий", "translit": "гра́цилис"},
+    {"id": "sartorius", "lat": "sartorius", "dict": "sartorius, a, um", "ru": "портняжный", "translit": "сарто́риус"},
+    {"id": "pectineus", "lat": "pectineus", "dict": "pectineus, a, um", "ru": "гребенчатый", "translit": "пэктинэ́ус"},
+    {"id": "iliopectineus", "lat": "iliopectineus", "dict": "iliopectineus, a, um", "ru": "подвздошно-гребенчатый", "translit": "илиопэктинэ́ус"},
+    {"id": "cruropopliteus", "lat": "cruropopliteus", "dict": "cruropopliteus, a, um", "ru": "голеноподколенный", "translit": "круропоплитэ́ус"},
+    {"id": "tendineus", "lat": "tendineus", "dict": "tendineus, a, um", "ru": "сухожильный", "translit": "тэнди́нэус"},
+    {"id": "anularis", "lat": "anularis", "dict": "anularis, e", "ru": "кольцевой", "translit": "ануля́рис"},
+    {"id": "lacuna", "lat": "lacuna", "dict": "lacuna, ae f", "ru": "лакуна", "translit": "лаку́на"},
+    {"id": "vas", "lat": "vas", "dict": "vas, vasis n", "ru": "сосуд", "translit": "вас"},
+    {"id": "tertius", "lat": "tertius", "dict": "tertius, a, um", "ru": "третий", "translit": "тэ́рциус"}
    ]
   },
   {

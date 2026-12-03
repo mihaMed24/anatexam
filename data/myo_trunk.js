@@ -1102,6 +1102,788 @@ const MYO_TRUNK = {
      "src": "Привес, с. 232"
     }
    ]
+  },
+  "m_pelvis": {
+   "nerves": {
+    "n_obturatorius": {
+     "lat": "n. obturatorius",
+     "ru": "запирательный нерв"
+    },
+    "n_glut_sup": {
+     "lat": "n. gluteus superior",
+     "ru": "верхний ягодичный нерв"
+    },
+    "n_glut_inf": {
+     "lat": "n. gluteus inferior",
+     "ru": "нижний ягодичный нерв"
+    },
+    "pl_lumb": {
+     "lat": "rr. musculares plexus lumbalis",
+     "ru": "мышечные ветви поясничного сплетения"
+    },
+    "pl_sacr": {
+     "lat": "rr. musculares plexus sacralis",
+     "ru": "мышечные ветви крестцового сплетения"
+    }
+   },
+   "muscles": {
+    "musculus_iliopsoas": {
+     "o": "большая поясничная мышца — тела и поперечные отростки XII грудного и I–IV поясничных позвонков (corpora et processus transversi); подвздошная — подвздошная ямка (fossa iliaca)",
+     "i": "малый вертел бедренной кости (trochanter minor); выходит на бедро через мышечную лакуну (lacuna musculorum)",
+     "f": "сгибает бедро и вращает его кнаружи; при фиксированной ноге сгибает поясничный отдел позвоночника",
+     "n": "pl_lumb",
+     "src": "Привес, с. 237"
+    },
+    "musculus_psoas_minor": {
+     "o": "тела XII грудного и I поясничного позвонков (corpora vertebrarum)",
+     "i": "подвздошная фасция (fascia iliaca) у подвздошно-лобкового возвышения (eminentia iliopubica)",
+     "f": "натягивает подвздошную фасцию; встречается не всегда",
+     "n": "pl_lumb",
+     "src": "Привес, с. 237"
+    },
+    "musculus_gluteus_maximus": {
+     "o": "наружная поверхность подвздошной кости (facies glutea), пояснично-грудная фасция (fascia thoracolumbalis), крестец и копчик (os sacrum, os coccygis), крестцово-бугорная связка (lig. sacrotuberale)",
+     "i": "ягодичная бугристость бедренной кости (tuberositas glutea) и подвздошно-большеберцовый тракт (tractus iliotibialis)",
+     "f": "разгибает бедро, вращая его кнаружи; выпрямляет наклонённое туловище, удерживает таз от запрокидывания",
+     "n": "n_glut_inf",
+     "src": "Привес, с. 237–238"
+    },
+    "musculus_gluteus_medius": {
+     "o": "наружная поверхность подвздошной кости (facies glutea ossis ilii)",
+     "i": "большой вертел бедренной кости (trochanter major), латеральная поверхность у верхушки",
+     "f": "отводит бедро; передние пучки вращают внутрь, задние — кнаружи; при опоре на одну ногу наклоняет таз в свою сторону",
+     "n": "n_glut_sup",
+     "src": "Привес, с. 238"
+    },
+    "musculus_gluteus_minimus": {
+     "o": "наружная поверхность подвздошной кости (facies glutea ossis ilii), под средней ягодичной",
+     "i": "передняя поверхность большого вертела (trochanter major)",
+     "f": "как у средней ягодичной: отводит бедро, передние пучки вращают внутрь",
+     "n": "n_glut_sup",
+     "src": "Привес, с. 238"
+    },
+    "musculus_tensor_fasciae_latae": {
+     "o": "верхняя передняя подвздошная ость (spina iliaca anterior superior), между листками широкой фасции",
+     "i": "переходит в подвздошно-большеберцовый тракт (tractus iliotibialis) → латеральный мыщелок большеберцовой кости (condylus lateralis tibiae)",
+     "f": "натягивает подвздошно-большеберцовый тракт, сгибает бедро",
+     "n": "n_glut_sup",
+     "src": "Привес, с. 238"
+    },
+    "musculus_piriformis": {
+     "o": "тазовая поверхность крестца латеральнее передних крестцовых отверстий (facies pelvica ossis sacri)",
+     "i": "большой вертел (trochanter major); выходит из таза через большое седалищное отверстие (foramen ischiadicum majus)",
+     "f": "вращает бедро кнаружи, отчасти отводит",
+     "n": "pl_sacr",
+     "src": "Привес, с. 238"
+    },
+    "musculus_obturatorius_internus": {
+     "o": "внутренняя поверхность окружности запирательного отверстия и запирательная мембрана (membrana obturatoria)",
+     "i": "вертельная ямка бедренной кости (fossa trochanterica); выходит через малое седалищное отверстие (foramen ischiadicum minus)",
+     "f": "вращает бедро кнаружи",
+     "n": "pl_sacr",
+     "src": "Привес, с. 238–239"
+    },
+    "musculi_gemelli": {
+     "o": "верхняя — седалищная ость (spina ischiadica); нижняя — седалищный бугор (tuber ischiadicum)",
+     "i": "вместе с сухожилием внутренней запирательной — вертельная ямка (fossa trochanterica)",
+     "f": "вращают бедро кнаружи",
+     "n": "pl_sacr",
+     "src": "Привес, с. 239"
+    },
+    "musculus_quadratus_femoris": {
+     "o": "седалищный бугор (tuber ischiadicum)",
+     "i": "межвертельный гребень бедренной кости (crista intertrochanterica)",
+     "f": "вращает бедро кнаружи",
+     "n": "pl_sacr",
+     "src": "Привес, с. 239"
+    },
+    "musculus_obturatorius_externus": {
+     "o": "наружная поверхность лобковой и седалищной костей вокруг запирательного отверстия и запирательная мембрана (membrana obturatoria)",
+     "i": "вертельная ямка (fossa trochanterica) и капсула тазобедренного сустава",
+     "f": "вращает бедро кнаружи",
+     "n": "n_obturatorius",
+     "src": "Привес, с. 239"
+    }
+   },
+   "moves": [
+    {
+     "id": "hip_flex",
+     "t": "Сгибание бедра (мышцы таза)",
+     "m": [
+      "musculus_iliopsoas",
+      "musculus_tensor_fasciae_latae"
+     ],
+     "x": [
+      "musculus_psoas_minor",
+      "musculus_gluteus_minimus",
+      "musculus_gluteus_medius"
+     ],
+     "src": "Привес, с. 237–238"
+    },
+    {
+     "id": "hip_ext",
+     "t": "Разгибание бедра",
+     "m": [
+      "musculus_gluteus_maximus"
+     ],
+     "x": [],
+     "src": "Привес, с. 238"
+    },
+    {
+     "id": "hip_abd",
+     "t": "Отведение бедра",
+     "m": [
+      "musculus_gluteus_medius",
+      "musculus_gluteus_minimus"
+     ],
+     "x": [
+      "musculus_piriformis",
+      "musculus_tensor_fasciae_latae"
+     ],
+     "src": "Привес, с. 238"
+    },
+    {
+     "id": "hip_ext_rot",
+     "t": "Вращение бедра кнаружи",
+     "m": [
+      "musculus_piriformis",
+      "musculus_obturatorius_internus",
+      "musculi_gemelli",
+      "musculus_quadratus_femoris",
+      "musculus_obturatorius_externus"
+     ],
+     "x": [
+      "musculus_gluteus_maximus",
+      "musculus_iliopsoas",
+      "musculus_gluteus_medius"
+     ],
+     "src": "Привес, с. 238–239"
+    },
+    {
+     "id": "hip_int_rot",
+     "t": "Вращение бедра внутрь",
+     "m": [
+      "musculus_gluteus_medius",
+      "musculus_gluteus_minimus"
+     ],
+     "x": [],
+     "src": "Привес, с. 238"
+    },
+    {
+     "id": "pelvis_tilt",
+     "t": "Наклон таза в сторону опорной ноги",
+     "m": [
+      "musculus_gluteus_medius"
+     ],
+     "x": [
+      "musculus_gluteus_minimus",
+      "musculus_piriformis"
+     ],
+     "src": "Привес, с. 238"
+    }
+   ]
+  },
+  "m_thigh": {
+   "nerves": {
+    "n_femoralis": {
+     "lat": "n. femoralis",
+     "ru": "бедренный нерв"
+    },
+    "n_obturatorius": {
+     "lat": "n. obturatorius",
+     "ru": "запирательный нерв"
+    },
+    "n_fem_obt": {
+     "lat": "n. femoralis et n. obturatorius",
+     "ru": "бедренный и запирательный нервы"
+    },
+    "n_obt_isch": {
+     "lat": "n. obturatorius et n. ischiadicus",
+     "ru": "запирательный и отчасти седалищный нервы"
+    },
+    "n_ischiadicus": {
+     "lat": "n. ischiadicus",
+     "ru": "седалищный нерв"
+    }
+   },
+   "muscles": {
+    "musculus_rectus_femoris": {
+     "o": "нижняя передняя подвздошная ость (spina iliaca anterior inferior) и край вертлужной впадины (acetabulum)",
+     "i": "через общее сухожилие четырёхглавой мышцы — надколенник и связка надколенника (lig. patellae) → бугристость большеберцовой кости (tuberositas tibiae)",
+     "f": "разгибает голень; единственная из головок, которая ещё сгибает бедро",
+     "n": "n_femoralis",
+     "src": "Привес, с. 240"
+    },
+    "musculus_vastus_lateralis": {
+     "o": "межвертельная линия (linea intertrochanterica), большой вертел, латеральная губа шероховатой линии (labium laterale lineae asperae)",
+     "i": "общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae)",
+     "f": "разгибает голень",
+     "n": "n_femoralis",
+     "src": "Привес, с. 240"
+    },
+    "musculus_vastus_medialis": {
+     "o": "медиальная губа шероховатой линии (labium mediale lineae asperae)",
+     "i": "общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae)",
+     "f": "разгибает голень",
+     "n": "n_femoralis",
+     "src": "Привес, с. 240"
+    },
+    "musculus_vastus_intermedius": {
+     "o": "передняя поверхность бедренной кости (facies anterior femoris)",
+     "i": "общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae)",
+     "f": "разгибает голень",
+     "n": "n_femoralis",
+     "src": "Привес, с. 240"
+    },
+    "musculus_sartorius": {
+     "o": "верхняя передняя подвздошная ость (spina iliaca anterior superior)",
+     "i": "бугристость большеберцовой кости (tuberositas tibiae) и фасция голени — в составе поверхностной «гусиной лапки» (pes anserinus superficialis)",
+     "f": "сгибает голень и вращает её внутрь; сгибает и супинирует бедро",
+     "n": "n_femoralis",
+     "src": "Привес, с. 240–241"
+    },
+    "musculus_semitendinosus": {
+     "o": "седалищный бугор (tuber ischiadicum)",
+     "i": "бугристость большеберцовой кости (tuberositas tibiae) — в «гусиной лапке»",
+     "f": "сгибает голень, разгибает бедро; при согнутом колене вращает голень внутрь",
+     "n": "n_ischiadicus",
+     "src": "Привес, с. 241"
+    },
+    "musculus_semimembranosus": {
+     "o": "седалищный бугор (tuber ischiadicum)",
+     "i": "тремя пучками («глубокая гусиная лапка», pes anserinus profundus): медиальный мыщелок большеберцовой кости, фасция подколенной мышцы, косая подколенная связка (lig. popliteum obliquum)",
+     "f": "сгибает голень, разгибает бедро; вращает голень внутрь",
+     "n": "n_ischiadicus",
+     "src": "Привес, с. 241"
+    },
+    "musculus_biceps_femoris": {
+     "o": "длинная головка — седалищный бугор (tuber ischiadicum); короткая — латеральная губа шероховатой линии (labium laterale lineae asperae)",
+     "i": "головка малоберцовой кости (caput fibulae)",
+     "f": "сгибает голень, разгибает бедро (длинная головка); при согнутом колене вращает голень кнаружи",
+     "n": "n_ischiadicus",
+     "src": "Привес, с. 241"
+    },
+    "musculus_pectineus": {
+     "o": "верхняя ветвь и гребень лобковой кости (pecten ossis pubis)",
+     "i": "гребенчатая линия бедренной кости (linea pectinea)",
+     "f": "приводит и сгибает бедро",
+     "n": "n_fem_obt",
+     "src": "Привес, с. 241"
+    },
+    "musculus_adductor_longus": {
+     "o": "передняя поверхность верхней ветви лобковой кости (ramus superior ossis pubis)",
+     "i": "медиальная губа шероховатой линии, средняя треть (labium mediale lineae asperae)",
+     "f": "приводит бедро, участвует в сгибании",
+     "n": "n_obturatorius",
+     "src": "Привес, с. 241"
+    },
+    "musculus_adductor_brevis": {
+     "o": "передняя поверхность лобковой кости (os pubis)",
+     "i": "медиальная губа шероховатой линии, верхняя часть (labium mediale lineae asperae)",
+     "f": "приводит бедро, участвует в сгибании",
+     "n": "n_obturatorius",
+     "src": "Привес, с. 242"
+    },
+    "musculus_adductor_magnus": {
+     "o": "ветви лобковой и седалищной костей и седалищный бугор (tuber ischiadicum)",
+     "i": "медиальная губа шероховатой линии на всём протяжении и медиальный надмыщелок бедра (epicondylus medialis)",
+     "f": "главный приводящий; разгибает бедро",
+     "n": "n_obt_isch",
+     "src": "Привес, с. 242"
+    },
+    "musculus_gracilis": {
+     "o": "нижняя ветвь лобковой кости у симфиза (ramus inferior ossis pubis)",
+     "i": "фасция голени у бугристости большеберцовой кости — в «гусиной лапке»",
+     "f": "приводит бедро, сгибает голень и вращает её внутрь",
+     "n": "n_obturatorius",
+     "src": "Привес, с. 242"
+    }
+   },
+   "moves": [
+    {
+     "id": "knee_ext",
+     "t": "Разгибание голени в коленном суставе",
+     "m": [
+      "musculus_rectus_femoris",
+      "musculus_vastus_lateralis",
+      "musculus_vastus_medialis",
+      "musculus_vastus_intermedius"
+     ],
+     "x": [],
+     "src": "Привес, с. 240"
+    },
+    {
+     "id": "knee_flex",
+     "t": "Сгибание голени в коленном суставе",
+     "m": [
+      "musculus_biceps_femoris",
+      "musculus_semitendinosus",
+      "musculus_semimembranosus",
+      "musculus_sartorius",
+      "musculus_gracilis"
+     ],
+     "x": [],
+     "src": "Привес, с. 240–242"
+    },
+    {
+     "id": "hip_flex_t",
+     "t": "Сгибание бедра (мышцы бедра)",
+     "m": [
+      "musculus_rectus_femoris",
+      "musculus_sartorius",
+      "musculus_pectineus",
+      "musculus_adductor_longus",
+      "musculus_adductor_brevis"
+     ],
+     "x": [
+      "musculus_gracilis"
+     ],
+     "src": "Привес, с. 240–242"
+    },
+    {
+     "id": "hip_ext_t",
+     "t": "Разгибание бедра (мышцы бедра)",
+     "m": [
+      "musculus_biceps_femoris",
+      "musculus_semitendinosus",
+      "musculus_semimembranosus",
+      "musculus_adductor_magnus"
+     ],
+     "x": [],
+     "src": "Привес, с. 241–242"
+    },
+    {
+     "id": "hip_add",
+     "t": "Приведение бедра",
+     "m": [
+      "musculus_adductor_magnus",
+      "musculus_adductor_longus",
+      "musculus_adductor_brevis",
+      "musculus_pectineus",
+      "musculus_gracilis"
+     ],
+     "x": [],
+     "src": "Привес, с. 241–242"
+    },
+    {
+     "id": "leg_rot_in",
+     "t": "Вращение голени внутрь (при согнутом колене)",
+     "m": [
+      "musculus_semitendinosus",
+      "musculus_semimembranosus",
+      "musculus_sartorius",
+      "musculus_gracilis"
+     ],
+     "x": [],
+     "src": "Привес, с. 240–242"
+    },
+    {
+     "id": "leg_rot_out",
+     "t": "Вращение голени кнаружи (при согнутом колене)",
+     "m": [
+      "musculus_biceps_femoris"
+     ],
+     "x": [],
+     "src": "Привес, с. 241"
+    }
+   ]
+  },
+  "m_leg": {
+   "nerves": {
+    "n_tibialis": {
+     "lat": "n. tibialis",
+     "ru": "большеберцовый нерв"
+    },
+    "n_per_prof": {
+     "lat": "n. peroneus (fibularis) profundus",
+     "ru": "глубокий малоберцовый нерв"
+    },
+    "n_per_sup": {
+     "lat": "n. peroneus (fibularis) superficialis",
+     "ru": "поверхностный малоберцовый нерв"
+    }
+   },
+   "muscles": {
+    "musculus_tibialis_anterior": {
+     "o": "латеральный мыщелок и латеральная поверхность большеберцовой кости, межкостная перепонка (membrana interossea), фасция голени",
+     "i": "медиальная клиновидная кость (os cuneiforme mediale) и основание I плюсневой кости",
+     "f": "разгибает стопу (тыльное сгибание) и супинирует её (поднимает медиальный край), приводит",
+     "n": "n_per_prof",
+     "src": "Привес, с. 243"
+    },
+    "musculus_extensor_digitorum_longus": {
+     "o": "латеральный мыщелок большеберцовой кости, головка и передняя поверхность малоберцовой кости, межкостная перепонка",
+     "i": "тыльное сухожильное растяжение II–V пальцев; отщепляет третью малоберцовую (m. peroneus tertius) к основанию V плюсневой кости",
+     "f": "разгибает II–V пальцы и стопу, пронирует стопу (поднимает латеральный край)",
+     "n": "n_per_prof",
+     "src": "Привес, с. 243"
+    },
+    "musculus_extensor_hallucis_longus": {
+     "o": "медиальная поверхность малоберцовой кости и межкостная перепонка (membrana interossea)",
+     "i": "дистальная фаланга большого пальца (phalanx distalis hallucis)",
+     "f": "разгибает большой палец и стопу, поднимает её медиальный край",
+     "n": "n_per_prof",
+     "src": "Привес, с. 243"
+    },
+    "musculus_peroneus_longus": {
+     "o": "головка и проксимальная треть латеральной поверхности малоберцовой кости (caput fibulae), межмышечные перегородки",
+     "i": "сухожилие идёт позади латеральной лодыжки и через подошву к медиальной клиновидной (os cuneiforme mediale) и I плюсневой кости",
+     "f": "сгибает (подошвенное сгибание) и пронирует стопу, отводит; вместе с передней большеберцовой — «стремя» поперечного свода",
+     "n": "n_per_sup",
+     "src": "Привес, с. 243–244"
+    },
+    "musculus_peroneus_brevis": {
+     "o": "латеральная поверхность малоберцовой кости, под длинной малоберцовой",
+     "i": "бугристость V плюсневой кости (tuberositas ossis metatarsi V)",
+     "f": "сгибает и пронирует стопу, отводит её",
+     "n": "n_per_sup",
+     "src": "Привес, с. 244"
+    },
+    "musculus_gastrocnemius": {
+     "o": "две головки — подколенная поверхность бедра над медиальным и латеральным мыщелками (facies poplitea femoris)",
+     "i": "через пяточное (ахиллово) сухожилие (tendo calcaneus) — бугор пяточной кости (tuber calcanei)",
+     "f": "сгибает стопу (подошвенное сгибание), супинирует её; сгибает голень (двусуставная)",
+     "n": "n_tibialis",
+     "src": "Привес, с. 244–245"
+    },
+    "musculus_soleus": {
+     "o": "головка и верхняя треть задней поверхности малоберцовой кости, задняя поверхность большеберцовой кости; сухожильная дуга (arcus tendineus m. solei)",
+     "i": "через пяточное сухожилие (tendo calcaneus) — бугор пяточной кости (tuber calcanei)",
+     "f": "сгибает стопу; при стоянии не даёт телу опрокинуться вперёд",
+     "n": "n_tibialis",
+     "src": "Привес, с. 244–245"
+    },
+    "musculus_plantaris": {
+     "o": "подколенная поверхность над латеральным мыщелком бедра и капсула коленного сустава",
+     "i": "длинное тонкое сухожилие к бугру пяточной кости (tuber calcanei)",
+     "f": "как трёхглавая мышца голени; рудимент, может отсутствовать",
+     "n": "n_tibialis",
+     "src": "Привес, с. 245"
+    },
+    "musculus_popliteus": {
+     "o": "латеральный надмыщелок бедра (epicondylus lateralis femoris) и капсула коленного сустава",
+     "i": "проксимальная часть задней поверхности большеберцовой кости (facies posterior tibiae)",
+     "f": "сгибает голень и вращает её внутрь",
+     "n": "n_tibialis",
+     "src": "Привес, с. 241"
+    },
+    "musculus_flexor_digitorum_longus": {
+     "o": "задняя поверхность большеберцовой кости (facies posterior tibiae)",
+     "i": "дистальные фаланги II–V пальцев (сухожилие идёт позади медиальной лодыжки)",
+     "f": "сгибает стопу и пальцы, супинирует стопу, укрепляет продольный свод",
+     "n": "n_tibialis",
+     "src": "Привес, с. 245"
+    },
+    "musculus_tibialis_posterior": {
+     "o": "межкостная перепонка и прилежащие поверхности большеберцовой и малоберцовой костей",
+     "i": "бугристость ладьевидной кости (tuberositas ossis navicularis), три клиновидные кости, основания II–IV плюсневых",
+     "f": "сгибает и приводит стопу (вместе с передней большеберцовой), супинирует; укрепляет свод",
+     "n": "n_tibialis",
+     "src": "Привес, с. 245"
+    },
+    "musculus_flexor_hallucis_longus": {
+     "o": "задняя поверхность малоберцовой кости (facies posterior fibulae)",
+     "i": "дистальная фаланга большого пальца; сухожилие проходит под опорой таранной кости (sustentaculum tali)",
+     "f": "сгибает большой палец, сгибает и супинирует стопу, укрепляет продольный свод",
+     "n": "n_tibialis",
+     "src": "Привес, с. 245–246"
+    }
+   },
+   "moves": [
+    {
+     "id": "dorsiflex",
+     "t": "Разгибание стопы (тыльное сгибание)",
+     "m": [
+      "musculus_tibialis_anterior",
+      "musculus_extensor_digitorum_longus",
+      "musculus_extensor_hallucis_longus"
+     ],
+     "x": [],
+     "src": "Привес, с. 243"
+    },
+    {
+     "id": "plantarflex",
+     "t": "Сгибание стопы (подошвенное сгибание)",
+     "m": [
+      "musculus_gastrocnemius",
+      "musculus_soleus",
+      "musculus_plantaris",
+      "musculus_tibialis_posterior",
+      "musculus_flexor_digitorum_longus",
+      "musculus_flexor_hallucis_longus",
+      "musculus_peroneus_longus",
+      "musculus_peroneus_brevis"
+     ],
+     "x": [],
+     "src": "Привес, с. 244–246"
+    },
+    {
+     "id": "supination",
+     "t": "Супинация стопы (подъём медиального края)",
+     "m": [
+      "musculus_tibialis_anterior",
+      "musculus_tibialis_posterior",
+      "musculus_flexor_digitorum_longus",
+      "musculus_flexor_hallucis_longus",
+      "musculus_extensor_hallucis_longus"
+     ],
+     "x": [
+      "musculus_gastrocnemius",
+      "musculus_soleus"
+     ],
+     "src": "Привес, с. 243–246"
+    },
+    {
+     "id": "pronation",
+     "t": "Пронация стопы (подъём латерального края)",
+     "m": [
+      "musculus_peroneus_longus",
+      "musculus_peroneus_brevis",
+      "musculus_extensor_digitorum_longus"
+     ],
+     "x": [],
+     "src": "Привес, с. 243–244"
+    },
+    {
+     "id": "adduction",
+     "t": "Приведение стопы",
+     "m": [
+      "musculus_tibialis_anterior",
+      "musculus_tibialis_posterior"
+     ],
+     "x": [
+      "musculus_gastrocnemius",
+      "musculus_soleus",
+      "musculus_flexor_hallucis_longus"
+     ],
+     "src": "Привес, с. 243, 245"
+    },
+    {
+     "id": "toes_ext",
+     "t": "Разгибание пальцев стопы (мышцы голени)",
+     "m": [
+      "musculus_extensor_digitorum_longus",
+      "musculus_extensor_hallucis_longus"
+     ],
+     "x": [],
+     "src": "Привес, с. 243"
+    },
+    {
+     "id": "toes_flex",
+     "t": "Сгибание пальцев стопы (мышцы голени)",
+     "m": [
+      "musculus_flexor_digitorum_longus",
+      "musculus_flexor_hallucis_longus"
+     ],
+     "x": [],
+     "src": "Привес, с. 245–246"
+    },
+    {
+     "id": "knee_flex_l",
+     "t": "Сгибание голени в коленном суставе (мышцы голени)",
+     "m": [
+      "musculus_gastrocnemius",
+      "musculus_popliteus"
+     ],
+     "x": [
+      "musculus_plantaris"
+     ],
+     "src": "Привес, с. 241, 245"
+    }
+   ]
+  },
+  "m_foot": {
+   "nerves": {
+    "n_per_prof": {
+     "lat": "n. peroneus (fibularis) profundus",
+     "ru": "глубокий малоберцовый нерв"
+    },
+    "n_pl_med": {
+     "lat": "n. plantaris medialis",
+     "ru": "медиальный подошвенный нерв"
+    },
+    "n_pl_lat": {
+     "lat": "n. plantaris lateralis",
+     "ru": "латеральный подошвенный нерв"
+    },
+    "n_pl_both": {
+     "lat": "nn. plantares medialis et lateralis",
+     "ru": "медиальный и латеральный подошвенные нервы"
+    }
+   },
+   "muscles": {
+    "musculus_extensor_digitorum_brevis": {
+     "o": "пяточная кость (calcaneus) перед входом в пазуху предплюсны (sinus tarsi)",
+     "i": "сухожилия к I–IV пальцам вплетаются в тыльное сухожильное растяжение; медиальное брюшко — короткий разгибатель большого пальца (m. extensor hallucis brevis)",
+     "f": "разгибает I–IV пальцы",
+     "n": "n_per_prof",
+     "src": "Привес, с. 246"
+    },
+    "musculus_abductor_hallucis": {
+     "o": "медиальный отросток пяточного бугра, удерживатель сгибателей (retinaculum mm. flexorum), бугристость ладьевидной кости",
+     "i": "медиальная сесамовидная кость и основание проксимальной фаланги большого пальца",
+     "f": "отводит большой палец, укрепляет медиальный край свода",
+     "n": "n_pl_med",
+     "src": "Привес, с. 246–247"
+    },
+    "musculus_flexor_hallucis_brevis": {
+     "o": "медиальная клиновидная кость (os cuneiforme mediale) и подошвенная пяточно-кубовидная связка",
+     "i": "две головки — к сесамовидным костям и основанию проксимальной фаланги большого пальца",
+     "f": "сгибает большой палец",
+     "n": "n_pl_both",
+     "src": "Привес, с. 247"
+    },
+    "musculus_adductor_hallucis": {
+     "o": "косая головка — кубовидная, латеральная клиновидная кости и основания II–IV плюсневых; поперечная — капсулы II–V плюснефаланговых суставов",
+     "i": "латеральная сесамовидная кость большого пальца",
+     "f": "приводит большой палец, укрепляет поперечный свод",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 247"
+    },
+    "musculus_abductor_digiti_minimi_pedis": {
+     "o": "пяточная кость (calcaneus)",
+     "i": "основание проксимальной фаланги мизинца",
+     "f": "отводит мизинец, укрепляет латеральный край свода",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 247–248"
+    },
+    "musculus_flexor_digiti_minimi_brevis_pedis": {
+     "o": "основание V плюсневой кости (basis ossis metatarsi V)",
+     "i": "основание проксимальной фаланги мизинца",
+     "f": "сгибает мизинец, укрепляет латеральный край свода",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 247–248"
+    },
+    "musculus_flexor_digitorum_brevis": {
+     "o": "пяточный бугор (tuber calcanei), под подошвенным апоневрозом",
+     "i": "средние фаланги II–V пальцев (сухожилия расщепляются, пропуская длинный сгибатель)",
+     "f": "сгибает II–V пальцы, укрепляет продольный свод",
+     "n": "n_pl_med",
+     "src": "Привес, с. 248"
+    },
+    "musculus_quadratus_plantae": {
+     "o": "пяточная кость (calcaneus)",
+     "i": "латеральный край сухожилия длинного сгибателя пальцев",
+     "f": "выпрямляет тягу длинного сгибателя пальцев",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 248"
+    },
+    "musculi_lumbricales_pedis": {
+     "o": "четыре сухожилия длинного сгибателя пальцев (tendines m. flexoris digitorum longi)",
+     "i": "медиальный край проксимальных фаланг II–V пальцев",
+     "f": "сгибают проксимальные фаланги, притягивают пальцы к большому",
+     "n": "n_pl_both",
+     "src": "Привес, с. 248"
+    },
+    "musculi_interossei_plantares": {
+     "o": "III–V плюсневые кости (ossa metatarsi), медиальные стороны",
+     "i": "основания проксимальных фаланг III–V пальцев",
+     "f": "приводят пальцы ко II пальцу (ось стопы — II палец)",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 248"
+    },
+    "musculi_interossei_dorsales_pedis": {
+     "o": "обращённые друг к другу стороны плюсневых костей",
+     "i": "основания проксимальных фаланг II–IV пальцев",
+     "f": "отводят пальцы от II пальца",
+     "n": "n_pl_lat",
+     "src": "Привес, с. 248"
+    }
+   },
+   "moves": [
+    {
+     "id": "toes_ext_s",
+     "t": "Разгибание пальцев (короткие мышцы стопы)",
+     "m": [
+      "musculus_extensor_digitorum_brevis"
+     ],
+     "x": [],
+     "src": "Привес, с. 246"
+    },
+    {
+     "id": "hallux_abd",
+     "t": "Отведение большого пальца стопы",
+     "m": [
+      "musculus_abductor_hallucis"
+     ],
+     "x": [],
+     "src": "Привес, с. 246–247"
+    },
+    {
+     "id": "hallux_add",
+     "t": "Приведение большого пальца стопы",
+     "m": [
+      "musculus_adductor_hallucis"
+     ],
+     "x": [],
+     "src": "Привес, с. 247"
+    },
+    {
+     "id": "hallux_flex",
+     "t": "Сгибание большого пальца (короткие мышцы)",
+     "m": [
+      "musculus_flexor_hallucis_brevis"
+     ],
+     "x": [
+      "musculus_abductor_hallucis",
+      "musculus_adductor_hallucis"
+     ],
+     "src": "Привес, с. 247"
+    },
+    {
+     "id": "little_toe",
+     "t": "Движения мизинца стопы (отведение, сгибание)",
+     "m": [
+      "musculus_abductor_digiti_minimi_pedis",
+      "musculus_flexor_digiti_minimi_brevis_pedis"
+     ],
+     "x": [
+      "musculi_interossei_plantares",
+      "musculi_interossei_dorsales_pedis",
+      "musculi_lumbricales_pedis",
+      "musculus_flexor_digitorum_brevis"
+     ],
+     "src": "Привес, с. 247–248"
+    },
+    {
+     "id": "toes_flex_s",
+     "t": "Сгибание II–V пальцев (короткие мышцы)",
+     "m": [
+      "musculus_flexor_digitorum_brevis",
+      "musculus_quadratus_plantae",
+      "musculi_lumbricales_pedis"
+     ],
+     "x": [
+      "musculi_interossei_plantares",
+      "musculi_interossei_dorsales_pedis",
+      "musculus_flexor_digiti_minimi_brevis_pedis"
+     ],
+     "src": "Привес, с. 248"
+    },
+    {
+     "id": "toes_spread",
+     "t": "Разведение пальцев от II пальца",
+     "m": [
+      "musculi_interossei_dorsales_pedis"
+     ],
+     "x": [
+      "musculus_abductor_hallucis",
+      "musculus_abductor_digiti_minimi_pedis"
+     ],
+     "src": "Привес, с. 248"
+    },
+    {
+     "id": "toes_together",
+     "t": "Приведение пальцев ко II пальцу",
+     "m": [
+      "musculi_interossei_plantares"
+     ],
+     "x": [
+      "musculus_adductor_hallucis"
+     ],
+     "src": "Привес, с. 248"
+    }
+   ]
   }
  },
  "scn": {
@@ -1919,6 +2701,420 @@ const MYO_TRUNK = {
      "h": [
       "aponeurosis_palmaris",
       "retinaculum_flexorum"
+     ]
+    }
+   ]
+  },
+  "m_pelvis": {
+   "src": "с. 236–239",
+   "steps": [
+    {
+     "t": "Общая схема",
+     "text": "Мышцы пояса нижней конечности идут от таза к бедру и двигают тазобедренный сустав. <b>Передняя группа</b> — сгибатели, прикрепляются к <b>малому вертелу</b> (trochanter minor): подвздошно-поясничная и малая поясничная. <b>Задняя группа</b> — разгибатели, отводящие и вращатели, прикрепляются к <b>большому вертелу</b> (trochanter major) или около него: ягодичные, напрягатель широкой фасции, грушевидная, внутренняя и наружная запирательные, близнецовые, квадратная мышца бедра (Привес, с. 237).",
+     "h": [
+      "musculus_iliopsoas",
+      "musculus_gluteus_maximus",
+      "musculus_gluteus_medius",
+      "musculus_piriformis"
+     ]
+    },
+    {
+     "t": "Подвздошно-поясничная мышца",
+     "text": "<b>Начало:</b> большая поясничная мышца — тела и поперечные отростки XII грудного и I–IV поясничных позвонков (corpora et processus transversi); подвздошная — подвздошная ямка (fossa iliaca).<br><b>Прикрепление:</b> малый вертел бедренной кости (trochanter minor); выходит на бедро через мышечную лакуну (lacuna musculorum).<br><b>Функция:</b> сгибает бедро и вращает его кнаружи; при фиксированной ноге сгибает поясничный отдел позвоночника.<br><b>Иннервация:</b> мышечные ветви поясничного сплетения <span class=\"lat\">(rr. musculares plexus lumbalis)</span>.<br><br>Две головки: <b>большая поясничная</b> (m. psoas major) и <b>подвздошная</b> (m. iliacus). Между ними в борозде лежит бедренный нерв.",
+     "h": [
+      "musculus_iliopsoas",
+      "musculus_psoas_major",
+      "musculus_iliacus"
+     ]
+    },
+    {
+     "t": "Малая поясничная мышца",
+     "text": "<b>Начало:</b> тела XII грудного и I поясничного позвонков (corpora vertebrarum).<br><b>Прикрепление:</b> подвздошная фасция (fascia iliaca) у подвздошно-лобкового возвышения (eminentia iliopubica).<br><b>Функция:</b> натягивает подвздошную фасцию; встречается не всегда.<br><b>Иннервация:</b> мышечные ветви поясничного сплетения <span class=\"lat\">(rr. musculares plexus lumbalis)</span>.",
+     "h": [
+      "musculus_psoas_minor"
+     ]
+    },
+    {
+     "t": "Большая ягодичная мышца",
+     "text": "<b>Начало:</b> наружная поверхность подвздошной кости (facies glutea), пояснично-грудная фасция (fascia thoracolumbalis), крестец и копчик (os sacrum, os coccygis), крестцово-бугорная связка (lig. sacrotuberale).<br><b>Прикрепление:</b> ягодичная бугристость бедренной кости (tuberositas glutea) и подвздошно-большеберцовый тракт (tractus iliotibialis).<br><b>Функция:</b> разгибает бедро, вращая его кнаружи; выпрямляет наклонённое туловище, удерживает таз от запрокидывания.<br><b>Иннервация:</b> нижний ягодичный нерв <span class=\"lat\">(n. gluteus inferior)</span>.<br><br>Антагонист подвздошно-поясничной. Под сухожилием у большого вертела — синовиальная сумка (bursa trochanterica m. glutei maximi).",
+     "h": [
+      "musculus_gluteus_maximus"
+     ]
+    },
+    {
+     "t": "Средняя и малая ягодичные",
+     "text": "<b>Средняя ягодичная мышца</b>. <b>Начало:</b> наружная поверхность подвздошной кости (facies glutea ossis ilii).<br><b>Прикрепление:</b> большой вертел бедренной кости (trochanter major), латеральная поверхность у верхушки.<br><b>Функция:</b> отводит бедро; передние пучки вращают внутрь, задние — кнаружи; при опоре на одну ногу наклоняет таз в свою сторону.<br><b>Иннервация:</b> верхний ягодичный нерв <span class=\"lat\">(n. gluteus superior)</span>.<br><br><b>Малая ягодичная мышца</b>. <b>Начало:</b> наружная поверхность подвздошной кости (facies glutea ossis ilii), под средней ягодичной.<br><b>Прикрепление:</b> передняя поверхность большого вертела (trochanter major).<br><b>Функция:</b> как у средней ягодичной: отводит бедро, передние пучки вращают внутрь.<br><b>Иннервация:</b> верхний ягодичный нерв <span class=\"lat\">(n. gluteus superior)</span>.",
+     "h": [
+      "musculus_gluteus_medius",
+      "musculus_gluteus_minimus"
+     ]
+    },
+    {
+     "t": "Напрягатель широкой фасции",
+     "text": "<b>Начало:</b> верхняя передняя подвздошная ость (spina iliaca anterior superior), между листками широкой фасции.<br><b>Прикрепление:</b> переходит в подвздошно-большеберцовый тракт (tractus iliotibialis) → латеральный мыщелок большеберцовой кости (condylus lateralis tibiae).<br><b>Функция:</b> натягивает подвздошно-большеберцовый тракт, сгибает бедро.<br><b>Иннервация:</b> верхний ягодичный нерв <span class=\"lat\">(n. gluteus superior)</span>.<br><br>Через подвздошно-большеберцовый тракт действует и на коленный сустав.",
+     "h": [
+      "tractus_iliotibialis"
+     ]
+    },
+    {
+     "t": "Грушевидная мышца",
+     "text": "<b>Начало:</b> тазовая поверхность крестца латеральнее передних крестцовых отверстий (facies pelvica ossis sacri).<br><b>Прикрепление:</b> большой вертел (trochanter major); выходит из таза через большое седалищное отверстие (foramen ischiadicum majus).<br><b>Функция:</b> вращает бедро кнаружи, отчасти отводит.<br><b>Иннервация:</b> мышечные ветви крестцового сплетения <span class=\"lat\">(rr. musculares plexus sacralis)</span>.<br><br>Делит большое седалищное отверстие на <b>над-</b> и <b>подгрушевидное</b> (foramen suprapiriforme et infrapiriforme) — через них выходят ягодичные сосуды и нервы, через подгрушевидное ещё и седалищный нерв.",
+     "h": [
+      "musculus_piriformis"
+     ]
+    },
+    {
+     "t": "Внутренняя запирательная и близнецовые",
+     "text": "<b>Внутренняя запирательная мышца</b>. <b>Начало:</b> внутренняя поверхность окружности запирательного отверстия и запирательная мембрана (membrana obturatoria).<br><b>Прикрепление:</b> вертельная ямка бедренной кости (fossa trochanterica); выходит через малое седалищное отверстие (foramen ischiadicum minus).<br><b>Функция:</b> вращает бедро кнаружи.<br><b>Иннервация:</b> мышечные ветви крестцового сплетения <span class=\"lat\">(rr. musculares plexus sacralis)</span>.<br><br><b>Близнецовые мышцы</b>. <b>Начало:</b> верхняя — седалищная ость (spina ischiadica); нижняя — седалищный бугор (tuber ischiadicum).<br><b>Прикрепление:</b> вместе с сухожилием внутренней запирательной — вертельная ямка (fossa trochanterica).<br><b>Функция:</b> вращают бедро кнаружи.<br><b>Иннервация:</b> мышечные ветви крестцового сплетения <span class=\"lat\">(rr. musculares plexus sacralis)</span>.",
+     "h": [
+      "musculus_obturatorius_internus",
+      "musculus_gemellus_superior",
+      "musculus_gemellus_inferior",
+      "musculi_gemelli"
+     ]
+    },
+    {
+     "t": "Квадратная мышца бедра и наружная запирательная",
+     "text": "<b>Квадратная мышца бедра</b>. <b>Начало:</b> седалищный бугор (tuber ischiadicum).<br><b>Прикрепление:</b> межвертельный гребень бедренной кости (crista intertrochanterica).<br><b>Функция:</b> вращает бедро кнаружи.<br><b>Иннервация:</b> мышечные ветви крестцового сплетения <span class=\"lat\">(rr. musculares plexus sacralis)</span>.<br><br><b>Наружная запирательная мышца</b>. <b>Начало:</b> наружная поверхность лобковой и седалищной костей вокруг запирательного отверстия и запирательная мембрана (membrana obturatoria).<br><b>Прикрепление:</b> вертельная ямка (fossa trochanterica) и капсула тазобедренного сустава.<br><b>Функция:</b> вращает бедро кнаружи.<br><b>Иннервация:</b> запирательный нерв <span class=\"lat\">(n. obturatorius)</span>.",
+     "h": [
+      "musculus_quadratus_femoris",
+      "musculus_obturatorius_externus"
+     ]
+    }
+   ]
+  },
+  "m_thigh": {
+   "src": "с. 239–242",
+   "steps": [
+    {
+     "t": "Три группы мышц бедра",
+     "text": "Мышцы бедра длинные и мощные, срастаются в многоглавые мышцы. <b>Передняя группа</b> (разгибатели голени): четырёхглавая и портняжная — нерв <b>бедренный</b> (n. femoralis). <b>Задняя</b> (сгибатели голени, разгибатели бедра): двуглавая, полусухожильная, полуперепончатая — нерв <b>седалищный</b> (n. ischiadicus). <b>Медиальная</b> (приводящие): гребенчатая, три приводящие и тонкая — нерв <b>запирательный</b> (n. obturatorius) (Привес, с. 239–240).",
+     "h": [
+      "musculus_rectus_femoris",
+      "musculus_biceps_femoris",
+      "musculus_adductor_longus",
+      "musculus_sartorius"
+     ]
+    },
+    {
+     "t": "Четырёхглавая: прямая мышца бедра",
+     "text": "<b>Начало:</b> нижняя передняя подвздошная ость (spina iliaca anterior inferior) и край вертлужной впадины (acetabulum).<br><b>Прикрепление:</b> через общее сухожилие четырёхглавой мышцы — надколенник и связка надколенника (lig. patellae) → бугристость большеберцовой кости (tuberositas tibiae).<br><b>Функция:</b> разгибает голень; единственная из головок, которая ещё сгибает бедро.<br><b>Иннервация:</b> бедренный нерв <span class=\"lat\">(n. femoralis)</span>.<br><br>Все четыре головки образуют общее сухожилие, в которое вставлен <b>надколенник</b> (patella) — он увеличивает плечо силы; дальше — <b>связка надколенника</b> (lig. patellae).",
+     "h": [
+      "musculus_rectus_femoris",
+      "tendo_recti_femoris",
+      "ligamentum_patellae",
+      "patella"
+     ]
+    },
+    {
+     "t": "Четырёхглавая: широкие мышцы",
+     "text": "<b>Латеральная широкая мышца бедра</b>. <b>Начало:</b> межвертельная линия (linea intertrochanterica), большой вертел, латеральная губа шероховатой линии (labium laterale lineae asperae).<br><b>Прикрепление:</b> общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae).<br><b>Функция:</b> разгибает голень.<br><b>Иннервация:</b> бедренный нерв <span class=\"lat\">(n. femoralis)</span>.<br><br><b>Медиальная широкая мышца бедра</b>. <b>Начало:</b> медиальная губа шероховатой линии (labium mediale lineae asperae).<br><b>Прикрепление:</b> общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae).<br><b>Функция:</b> разгибает голень.<br><b>Иннервация:</b> бедренный нерв <span class=\"lat\">(n. femoralis)</span>.<br><br><b>Промежуточная широкая мышца бедра</b>. <b>Начало:</b> передняя поверхность бедренной кости (facies anterior femoris).<br><b>Прикрепление:</b> общее сухожилие четырёхглавой → надколенник, бугристость большеберцовой кости (tuberositas tibiae).<br><b>Функция:</b> разгибает голень.<br><b>Иннервация:</b> бедренный нерв <span class=\"lat\">(n. femoralis)</span>.",
+     "h": [
+      "musculus_vastus_lateralis",
+      "musculus_vastus_medialis",
+      "musculus_vastus_intermedius"
+     ]
+    },
+    {
+     "t": "Портняжная мышца",
+     "text": "<b>Начало:</b> верхняя передняя подвздошная ость (spina iliaca anterior superior).<br><b>Прикрепление:</b> бугристость большеберцовой кости (tuberositas tibiae) и фасция голени — в составе поверхностной «гусиной лапки» (pes anserinus superficialis).<br><b>Функция:</b> сгибает голень и вращает её внутрь; сгибает и супинирует бедро.<br><b>Иннервация:</b> бедренный нерв <span class=\"lat\">(n. femoralis)</span>.<br><br>Самая длинная мышца тела; латеральная граница бедренного треугольника.",
+     "h": [
+      "musculus_sartorius",
+      "tendo_sartorii"
+     ]
+    },
+    {
+     "t": "Полусухожильная и полуперепончатая",
+     "text": "<b>Полусухожильная мышца</b>. <b>Начало:</b> седалищный бугор (tuber ischiadicum).<br><b>Прикрепление:</b> бугристость большеберцовой кости (tuberositas tibiae) — в «гусиной лапке».<br><b>Функция:</b> сгибает голень, разгибает бедро; при согнутом колене вращает голень внутрь.<br><b>Иннервация:</b> седалищный нерв <span class=\"lat\">(n. ischiadicus)</span>.<br><br><b>Полуперепончатая мышца</b>. <b>Начало:</b> седалищный бугор (tuber ischiadicum).<br><b>Прикрепление:</b> тремя пучками («глубокая гусиная лапка», pes anserinus profundus): медиальный мыщелок большеберцовой кости, фасция подколенной мышцы, косая подколенная связка (lig. popliteum obliquum).<br><b>Функция:</b> сгибает голень, разгибает бедро; вращает голень внутрь.<br><b>Иннервация:</b> седалищный нерв <span class=\"lat\">(n. ischiadicus)</span>.",
+     "h": [
+      "musculus_semitendinosus",
+      "musculus_semimembranosus",
+      "tendo_semitendinosi"
+     ]
+    },
+    {
+     "t": "Двуглавая мышца бедра",
+     "text": "<b>Начало:</b> длинная головка — седалищный бугор (tuber ischiadicum); короткая — латеральная губа шероховатой линии (labium laterale lineae asperae).<br><b>Прикрепление:</b> головка малоберцовой кости (caput fibulae).<br><b>Функция:</b> сгибает голень, разгибает бедро (длинная головка); при согнутом колене вращает голень кнаружи.<br><b>Иннервация:</b> седалищный нерв <span class=\"lat\">(n. ischiadicus)</span>.",
+     "h": [
+      "musculus_biceps_femoris",
+      "caput_longum_bicipitis_femoris",
+      "caput_breve_bicipitis_femoris"
+     ]
+    },
+    {
+     "t": "Гребенчатая и длинная приводящая",
+     "text": "<b>Гребенчатая мышца</b>. <b>Начало:</b> верхняя ветвь и гребень лобковой кости (pecten ossis pubis).<br><b>Прикрепление:</b> гребенчатая линия бедренной кости (linea pectinea).<br><b>Функция:</b> приводит и сгибает бедро.<br><b>Иннервация:</b> бедренный и запирательный нервы <span class=\"lat\">(n. femoralis et n. obturatorius)</span>.<br><br><b>Длинная приводящая мышца</b>. <b>Начало:</b> передняя поверхность верхней ветви лобковой кости (ramus superior ossis pubis).<br><b>Прикрепление:</b> медиальная губа шероховатой линии, средняя треть (labium mediale lineae asperae).<br><b>Функция:</b> приводит бедро, участвует в сгибании.<br><b>Иннервация:</b> запирательный нерв <span class=\"lat\">(n. obturatorius)</span>.",
+     "h": [
+      "musculus_pectineus",
+      "musculus_adductor_longus"
+     ]
+    },
+    {
+     "t": "Короткая и большая приводящие",
+     "text": "<b>Короткая приводящая мышца</b>. <b>Начало:</b> передняя поверхность лобковой кости (os pubis).<br><b>Прикрепление:</b> медиальная губа шероховатой линии, верхняя часть (labium mediale lineae asperae).<br><b>Функция:</b> приводит бедро, участвует в сгибании.<br><b>Иннервация:</b> запирательный нерв <span class=\"lat\">(n. obturatorius)</span>.<br><br><b>Большая приводящая мышца</b>. <b>Начало:</b> ветви лобковой и седалищной костей и седалищный бугор (tuber ischiadicum).<br><b>Прикрепление:</b> медиальная губа шероховатой линии на всём протяжении и медиальный надмыщелок бедра (epicondylus medialis).<br><b>Функция:</b> главный приводящий; разгибает бедро.<br><b>Иннервация:</b> запирательный и отчасти седалищный нервы <span class=\"lat\">(n. obturatorius et n. ischiadicus)</span>.",
+     "h": [
+      "musculus_adductor_magnus"
+     ]
+    },
+    {
+     "t": "Тонкая мышца и гусиная лапка",
+     "text": "<b>Начало:</b> нижняя ветвь лобковой кости у симфиза (ramus inferior ossis pubis).<br><b>Прикрепление:</b> фасция голени у бугристости большеберцовой кости — в «гусиной лапке».<br><b>Функция:</b> приводит бедро, сгибает голень и вращает её внутрь.<br><b>Иннервация:</b> запирательный нерв <span class=\"lat\">(n. obturatorius)</span>.<br><br>Сухожилия портняжной, тонкой и полусухожильной образуют <b>поверхностную гусиную лапку</b> (pes anserinus superficialis), под ней сумка (bursa anserina).",
+     "h": [
+      "musculus_gracilis",
+      "tendo_gracilis",
+      "tendo_sartorii",
+      "tendo_semitendinosi"
+     ]
+    }
+   ]
+  },
+  "m_leg": {
+   "src": "с. 242–246",
+   "steps": [
+    {
+     "t": "Три группы мышц голени",
+     "text": "<b>Передняя группа</b> — разгибатели стопы и пальцев (n. peroneus profundus). <b>Латеральная</b> — малоберцовые мышцы, сгибают и пронируют стопу (n. peroneus superficialis). <b>Задняя</b> — сгибатели стопы и пальцев, два слоя (n. tibialis). Мясистые части лежат вверху, книзу мышцы переходят в сухожилия — поэтому голень конической формы (Привес, с. 242–243).",
+     "h": [
+      "musculus_tibialis_anterior",
+      "musculus_peroneus_longus",
+      "musculus_soleus",
+      "caput_mediale_gastrocnemii"
+     ]
+    },
+    {
+     "t": "Передняя большеберцовая мышца",
+     "text": "<b>Начало:</b> латеральный мыщелок и латеральная поверхность большеберцовой кости, межкостная перепонка (membrana interossea), фасция голени.<br><b>Прикрепление:</b> медиальная клиновидная кость (os cuneiforme mediale) и основание I плюсневой кости.<br><b>Функция:</b> разгибает стопу (тыльное сгибание) и супинирует её (поднимает медиальный край), приводит.<br><b>Иннервация:</b> глубокий малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) profundus)</span>.",
+     "h": [
+      "musculus_tibialis_anterior"
+     ]
+    },
+    {
+     "t": "Длинные разгибатели пальцев",
+     "text": "<b>Длинный разгибатель пальцев</b>. <b>Начало:</b> латеральный мыщелок большеберцовой кости, головка и передняя поверхность малоберцовой кости, межкостная перепонка.<br><b>Прикрепление:</b> тыльное сухожильное растяжение II–V пальцев; отщепляет третью малоберцовую (m. peroneus tertius) к основанию V плюсневой кости.<br><b>Функция:</b> разгибает II–V пальцы и стопу, пронирует стопу (поднимает латеральный край).<br><b>Иннервация:</b> глубокий малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) profundus)</span>.<br><br><b>Длинный разгибатель большого пальца стопы</b>. <b>Начало:</b> медиальная поверхность малоберцовой кости и межкостная перепонка (membrana interossea).<br><b>Прикрепление:</b> дистальная фаланга большого пальца (phalanx distalis hallucis).<br><b>Функция:</b> разгибает большой палец и стопу, поднимает её медиальный край.<br><b>Иннервация:</b> глубокий малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) profundus)</span>.<br><br>От длинного разгибателя пальцев отщепляется <b>третья малоберцовая мышца</b> (m. peroneus tertius) к основанию V плюсневой кости — пронатор стопы, есть только у человека.",
+     "h": [
+      "musculus_extensor_digitorum_longus",
+      "tendo_ehl",
+      "tendo_peronei_tertii"
+     ]
+    },
+    {
+     "t": "Латеральная группа: малоберцовые мышцы",
+     "text": "<b>Длинная малоберцовая мышца</b>. <b>Начало:</b> головка и проксимальная треть латеральной поверхности малоберцовой кости (caput fibulae), межмышечные перегородки.<br><b>Прикрепление:</b> сухожилие идёт позади латеральной лодыжки и через подошву к медиальной клиновидной (os cuneiforme mediale) и I плюсневой кости.<br><b>Функция:</b> сгибает (подошвенное сгибание) и пронирует стопу, отводит; вместе с передней большеберцовой — «стремя» поперечного свода.<br><b>Иннервация:</b> поверхностный малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) superficialis)</span>.<br><br><b>Короткая малоберцовая мышца</b>. <b>Начало:</b> латеральная поверхность малоберцовой кости, под длинной малоберцовой.<br><b>Прикрепление:</b> бугристость V плюсневой кости (tuberositas ossis metatarsi V).<br><b>Функция:</b> сгибает и пронирует стопу, отводит её.<br><b>Иннервация:</b> поверхностный малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) superficialis)</span>.",
+     "h": [
+      "musculus_peroneus_longus",
+      "musculus_peroneus_brevis",
+      "tendo_peronei_longi"
+     ]
+    },
+    {
+     "t": "Трёхглавая мышца голени: икроножная",
+     "text": "<b>Начало:</b> две головки — подколенная поверхность бедра над медиальным и латеральным мыщелками (facies poplitea femoris).<br><b>Прикрепление:</b> через пяточное (ахиллово) сухожилие (tendo calcaneus) — бугор пяточной кости (tuber calcanei).<br><b>Функция:</b> сгибает стопу (подошвенное сгибание), супинирует её; сгибает голень (двусуставная).<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.<br><br>Икроножная + камбаловидная = <b>трёхглавая мышца голени</b> (m. triceps surae), общее <b>пяточное (ахиллово) сухожилие</b> (tendo calcaneus).",
+     "h": [
+      "caput_laterale_gastrocnemii",
+      "caput_mediale_gastrocnemii",
+      "tendo_calcaneus"
+     ]
+    },
+    {
+     "t": "Камбаловидная и подошвенная",
+     "text": "<b>Камбаловидная мышца</b>. <b>Начало:</b> головка и верхняя треть задней поверхности малоберцовой кости, задняя поверхность большеберцовой кости; сухожильная дуга (arcus tendineus m. solei).<br><b>Прикрепление:</b> через пяточное сухожилие (tendo calcaneus) — бугор пяточной кости (tuber calcanei).<br><b>Функция:</b> сгибает стопу; при стоянии не даёт телу опрокинуться вперёд.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.<br><br><b>Подошвенная мышца</b>. <b>Начало:</b> подколенная поверхность над латеральным мыщелком бедра и капсула коленного сустава.<br><b>Прикрепление:</b> длинное тонкое сухожилие к бугру пяточной кости (tuber calcanei).<br><b>Функция:</b> как трёхглавая мышца голени; рудимент, может отсутствовать.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.",
+     "h": [
+      "musculus_soleus",
+      "musculus_plantaris",
+      "arcus_tendineus_solei",
+      "tendo_plantaris"
+     ]
+    },
+    {
+     "t": "Глубокий слой: подколенная мышца",
+     "text": "<b>Начало:</b> латеральный надмыщелок бедра (epicondylus lateralis femoris) и капсула коленного сустава.<br><b>Прикрепление:</b> проксимальная часть задней поверхности большеберцовой кости (facies posterior tibiae).<br><b>Функция:</b> сгибает голень и вращает её внутрь.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.",
+     "h": [
+      "musculus_popliteus"
+     ]
+    },
+    {
+     "t": "Глубокий слой: длинные сгибатели и задняя большеберцовая",
+     "text": "<b>Длинный сгибатель пальцев</b>. <b>Начало:</b> задняя поверхность большеберцовой кости (facies posterior tibiae).<br><b>Прикрепление:</b> дистальные фаланги II–V пальцев (сухожилие идёт позади медиальной лодыжки).<br><b>Функция:</b> сгибает стопу и пальцы, супинирует стопу, укрепляет продольный свод.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.<br><br><b>Задняя большеберцовая мышца</b>. <b>Начало:</b> межкостная перепонка и прилежащие поверхности большеберцовой и малоберцовой костей.<br><b>Прикрепление:</b> бугристость ладьевидной кости (tuberositas ossis navicularis), три клиновидные кости, основания II–IV плюсневых.<br><b>Функция:</b> сгибает и приводит стопу (вместе с передней большеберцовой), супинирует; укрепляет свод.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.<br><br><b>Длинный сгибатель большого пальца стопы</b>. <b>Начало:</b> задняя поверхность малоберцовой кости (facies posterior fibulae).<br><b>Прикрепление:</b> дистальная фаланга большого пальца; сухожилие проходит под опорой таранной кости (sustentaculum tali).<br><b>Функция:</b> сгибает большой палец, сгибает и супинирует стопу, укрепляет продольный свод.<br><b>Иннервация:</b> большеберцовый нерв <span class=\"lat\">(n. tibialis)</span>.<br><br>Порядок сухожилий позади медиальной лодыжки (спереди назад): задняя большеберцовая → длинный сгибатель пальцев → длинный сгибатель большого пальца.",
+     "h": [
+      "musculus_flexor_digitorum_longus",
+      "musculus_tibialis_posterior",
+      "musculus_flexor_hallucis_longus",
+      "tendo_tibialis_posterioris",
+      "tendo_fdl"
+     ]
+    },
+    {
+     "t": "Голеноподколенный канал",
+     "text": "<b>Голеноподколенный канал</b> (canalis cruropopliteus, канал Грубера) идёт между поверхностным и глубоким слоями задних мышц: спереди — задняя большеберцовая мышца и длинный сгибатель большого пальца, сзади — камбаловидная. Верхнее отверстие — под <b>сухожильной дугой камбаловидной мышцы</b> (arcus tendineus m. solei). В нём проходят большеберцовый нерв (n. tibialis) и задние большеберцовые артерия и вены (Привес, с. 253; карточка Сапина 39).",
+     "h": [
+      "canalis_cruropopliteus",
+      "arcus_tendineus_solei",
+      "musculus_soleus",
+      "musculus_tibialis_posterior"
+     ]
+    }
+   ]
+  },
+  "m_foot": {
+   "src": "с. 246–248",
+   "steps": [
+    {
+     "t": "Группы мышц стопы",
+     "text": "Кроме сухожилий длинных мышц голени, у стопы свои короткие мышцы. <b>Тыльные</b> — короткие разгибатели (n. peroneus profundus). <b>Подошвенные</b> — медиальная группа (большой палец), латеральная (мизинец) и средняя (Привес, с. 246). Нервы подошвы — медиальный и латеральный подошвенные (nn. plantares medialis et lateralis).",
+     "h": [
+      "musculus_extensor_digitorum_brevis",
+      "musculus_abductor_hallucis",
+      "musculus_abductor_digiti_minimi_pedis",
+      "musculus_flexor_digitorum_brevis"
+     ]
+    },
+    {
+     "t": "Тыл стопы: короткие разгибатели",
+     "text": "<b>Начало:</b> пяточная кость (calcaneus) перед входом в пазуху предплюсны (sinus tarsi).<br><b>Прикрепление:</b> сухожилия к I–IV пальцам вплетаются в тыльное сухожильное растяжение; медиальное брюшко — короткий разгибатель большого пальца (m. extensor hallucis brevis).<br><b>Функция:</b> разгибает I–IV пальцы.<br><b>Иннервация:</b> глубокий малоберцовый нерв <span class=\"lat\">(n. peroneus (fibularis) profundus)</span>.",
+     "h": [
+      "musculus_extensor_digitorum_brevis",
+      "musculus_extensor_hallucis_brevis"
+     ]
+    },
+    {
+     "t": "Медиальная группа: отводящая и короткий сгибатель",
+     "text": "<b>Мышца, отводящая большой палец стопы</b>. <b>Начало:</b> медиальный отросток пяточного бугра, удерживатель сгибателей (retinaculum mm. flexorum), бугристость ладьевидной кости.<br><b>Прикрепление:</b> медиальная сесамовидная кость и основание проксимальной фаланги большого пальца.<br><b>Функция:</b> отводит большой палец, укрепляет медиальный край свода.<br><b>Иннервация:</b> медиальный подошвенный нерв <span class=\"lat\">(n. plantaris medialis)</span>.<br><br><b>Короткий сгибатель большого пальца стопы</b>. <b>Начало:</b> медиальная клиновидная кость (os cuneiforme mediale) и подошвенная пяточно-кубовидная связка.<br><b>Прикрепление:</b> две головки — к сесамовидным костям и основанию проксимальной фаланги большого пальца.<br><b>Функция:</b> сгибает большой палец.<br><b>Иннервация:</b> медиальный и латеральный подошвенные нервы <span class=\"lat\">(nn. plantares medialis et lateralis)</span>.",
+     "h": [
+      "musculus_abductor_hallucis",
+      "musculus_flexor_hallucis_brevis"
+     ]
+    },
+    {
+     "t": "Медиальная группа: приводящая большой палец",
+     "text": "<b>Начало:</b> косая головка — кубовидная, латеральная клиновидная кости и основания II–IV плюсневых; поперечная — капсулы II–V плюснефаланговых суставов.<br><b>Прикрепление:</b> латеральная сесамовидная кость большого пальца.<br><b>Функция:</b> приводит большой палец, укрепляет поперечный свод.<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.<br><br>Две головки — <b>косая</b> (caput obliquum) и <b>поперечная</b> (caput transversum); лежит глубоко.",
+     "h": [
+      "musculus_flexor_hallucis_brevis"
+     ]
+    },
+    {
+     "t": "Латеральная группа",
+     "text": "<b>Мышца, отводящая мизинец стопы</b>. <b>Начало:</b> пяточная кость (calcaneus).<br><b>Прикрепление:</b> основание проксимальной фаланги мизинца.<br><b>Функция:</b> отводит мизинец, укрепляет латеральный край свода.<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.<br><br><b>Короткий сгибатель мизинца стопы</b>. <b>Начало:</b> основание V плюсневой кости (basis ossis metatarsi V).<br><b>Прикрепление:</b> основание проксимальной фаланги мизинца.<br><b>Функция:</b> сгибает мизинец, укрепляет латеральный край свода.<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.",
+     "h": [
+      "musculus_abductor_digiti_minimi_pedis",
+      "musculus_flexor_digiti_minimi_brevis_pedis"
+     ]
+    },
+    {
+     "t": "Средняя группа: короткий сгибатель и квадратная мышца",
+     "text": "<b>Короткий сгибатель пальцев</b>. <b>Начало:</b> пяточный бугор (tuber calcanei), под подошвенным апоневрозом.<br><b>Прикрепление:</b> средние фаланги II–V пальцев (сухожилия расщепляются, пропуская длинный сгибатель).<br><b>Функция:</b> сгибает II–V пальцы, укрепляет продольный свод.<br><b>Иннервация:</b> медиальный подошвенный нерв <span class=\"lat\">(n. plantaris medialis)</span>.<br><br><b>Квадратная мышца подошвы (добавочный сгибатель)</b>. <b>Начало:</b> пяточная кость (calcaneus).<br><b>Прикрепление:</b> латеральный край сухожилия длинного сгибателя пальцев.<br><b>Функция:</b> выпрямляет тягу длинного сгибателя пальцев.<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.",
+     "h": [
+      "musculus_flexor_digitorum_brevis",
+      "musculus_quadratus_plantae",
+      "tendines_fdb",
+      "tendines_fdl"
+     ]
+    },
+    {
+     "t": "Червеобразные и межкостные",
+     "text": "<b>Червеобразные мышцы стопы</b>. <b>Начало:</b> четыре сухожилия длинного сгибателя пальцев (tendines m. flexoris digitorum longi).<br><b>Прикрепление:</b> медиальный край проксимальных фаланг II–V пальцев.<br><b>Функция:</b> сгибают проксимальные фаланги, притягивают пальцы к большому.<br><b>Иннервация:</b> медиальный и латеральный подошвенные нервы <span class=\"lat\">(nn. plantares medialis et lateralis)</span>.<br><br><b>Подошвенные межкостные мышцы</b>. <b>Начало:</b> III–V плюсневые кости (ossa metatarsi), медиальные стороны.<br><b>Прикрепление:</b> основания проксимальных фаланг III–V пальцев.<br><b>Функция:</b> приводят пальцы ко II пальцу (ось стопы — II палец).<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.<br><br><b>Тыльные межкостные мышцы стопы</b>. <b>Начало:</b> обращённые друг к другу стороны плюсневых костей.<br><b>Прикрепление:</b> основания проксимальных фаланг II–IV пальцев.<br><b>Функция:</b> отводят пальцы от II пальца.<br><b>Иннервация:</b> латеральный подошвенный нерв <span class=\"lat\">(n. plantaris lateralis)</span>.<br><br>На стопе межкостные группируются вокруг <b>II пальца</b> (на кисти — вокруг III): три подошвенные приводят к нему, четыре тыльные отводят.",
+     "h": [
+      "musculi_lumbricales_pedis",
+      "musculi_interossei_plantares",
+      "musculi_interossei_dorsales_pedis"
+     ]
+    },
+    {
+     "t": "Подошвенный апоневроз",
+     "text": "<b>Подошвенный апоневроз</b> (aponeurosis plantaris) — утолщённая фасция подошвы от пяточного бугра к основаниям пальцев; сращён с коротким сгибателем пальцев, к пальцам делится на пять пучков. От его краёв вглубь идут две перегородки — подошва делится на медиальное, промежуточное и латеральное вместилища (по трём группам мышц) (Привес, с. 251).",
+     "h": [
+      "aponeurosis_plantaris",
+      "tuber_calcanei",
+      "musculus_flexor_digitorum_brevis"
+     ]
+    }
+   ]
+  },
+  "m_fasc_lower": {
+   "src": "с. 248–254",
+   "steps": [
+    {
+     "t": "Общий план фасций",
+     "text": "Фасции ноги — непрерывный футляр: <b>подвздошная</b> (fascia iliaca) и <b>ягодичная</b> (fascia glutea) → <b>широкая фасция бедра</b> (fascia lata) → <b>подколенная</b> (fascia poplitea) → <b>фасция голени</b> (fascia cruris) → <b>тыльная фасция стопы</b> и <b>подошвенный апоневроз</b>. Футляр даёт межмышечные перегородки, у голеностопного сустава утолщается в удерживатели (Привес, с. 248–251).",
+     "h": [
+      "tractus_iliotibialis",
+      "fascia_cruris",
+      "aponeurosis_plantaris"
+     ]
+    },
+    {
+     "t": "Широкая фасция бедра",
+     "text": "<b>Широкая фасция бедра</b> (fascia lata) — самая плотная фасция тела. В бедренном треугольнике — два листка; поверхностный образует <b>подкожную щель</b> (hiatus saphenus) с <b>серповидным краем</b> (margo falciformis), закрытую <b>решётчатой фасцией</b> (fascia cribrosa) — здесь большая подкожная вена впадает в бедренную. Fascia lata даёт латеральную и медиальную межмышечные перегородки; на латеральной стороне — <b>подвздошно-большеберцовый тракт</b> (tractus iliotibialis) (Привес, с. 248–249).",
+     "h": [
+      "tractus_iliotibialis",
+      "trigonum_femorale"
+     ]
+    },
+    {
+     "t": "Мышечная и сосудистая лакуны",
+     "text": "Под <b>паховой связкой</b> (lig. inguinale) <b>подвздошно-гребенчатая дуга</b> (arcus iliopectineus) делит пространство на две лакуны:<br>• <b>мышечная</b> (lacuna musculorum, латерально) — подвздошно-поясничная мышца и бедренный нерв;<br>• <b>сосудистая</b> (lacuna vasorum, медиально) — бедренные артерия и вена (вена медиальнее), лимфатические сосуды. Границы сосудистой: спереди паховая связка, сзади гребенчатая связка, латерально дуга, медиально лакунарная связка (Привес, с. 252; карточка Сапина 35).",
+     "h": [
+      "ligamentum_inguinale",
+      "arcus_iliopectineus",
+      "lacuna_vasorum"
+     ]
+    },
+    {
+     "t": "Бедренный треугольник и бедренный канал",
+     "text": "<b>Бедренный треугольник</b> (trigonum femorale): сверху паховая связка, латерально портняжная мышца, медиально длинная приводящая; дно — подвздошно-гребенчатая ямка. В нём бедренные артерия и вена.<br><b>Бедренный канал</b> (~2 см) — в норме лишь <b>бедренное кольцо</b> (anulus femoralis) в медиальном углу сосудистой лакуны: латерально бедренная вена, спереди паховая связка, медиально лакунарная связка, сзади гребенчатая связка. Выход — подкожная щель. Место бедренных грыж, чаще у женщин (Привес, с. 252–253; карточка Сапина 34).",
+     "h": [
+      "trigonum_femorale",
+      "ligamentum_inguinale",
+      "lacuna_vasorum"
+     ]
+    },
+    {
+     "t": "Приводящий канал",
+     "text": "<b>Приводящий канал</b> (canalis adductorius) продолжает бедренный треугольник книзу: латерально — медиальная широкая мышца, медиально — большая приводящая, спереди — сухожильная пластинка между ними (lamina vastoadductoria), прикрытая портняжной мышцей. Нижнее отверстие — <b>сухожильная (приводящая) щель</b> (hiatus adductorius) — ведёт в подколенную ямку (Привес, с. 252; карточка Сапина 35).",
+     "h": [
+      "trigonum_femorale"
+     ]
+    },
+    {
+     "t": "Подколенная ямка",
+     "text": "<b>Подколенная ямка</b> (fossa poplitea) — ромб: вверху латерально двуглавая мышца бедра, медиально полусухожильная и полуперепончатая; внизу — две головки икроножной. Дно — подколенная поверхность бедра и задняя стенка коленного сустава; сверху прикрыта подколенной фасцией. Сосудисто-нервный пучок от поверхности вглубь: <b>«НеВА»</b> — нерв (большеберцовый), вена, артерия (Привес, с. 252–253; карточка Сапина 36).",
+     "h": [
+      "fossa_poplitea"
+     ]
+    },
+    {
+     "t": "Каналы голени",
+     "text": "<b>Голеноподколенный канал</b> (canalis cruropopliteus, канал Грубера): спереди задняя большеберцовая и длинный сгибатель большого пальца, сзади камбаловидная; вход — под сухожильной дугой камбаловидной мышцы; большеберцовый нерв и задние большеберцовые сосуды.<br><b>Нижний мышечно-малоберцовый</b> (canalis musculoperoneus inferior) — малоберцовая кость, длинный сгибатель большого пальца, задняя большеберцовая; малоберцовые сосуды.<br><b>Верхний мышечно-малоберцовый</b> (canalis musculoperoneus superior) — малоберцовая кость и длинная малоберцовая; поверхностный малоберцовый нерв (Привес, с. 253; карточки Сапина 39–40).",
+     "h": [
+      "canalis_cruropopliteus",
+      "arcus_tendineus_solei",
+      "fascia_cruris"
+     ]
+    },
+    {
+     "t": "Фасция голени и удерживатели разгибателей",
+     "text": "<b>Фасция голени</b> (fascia cruris) даёт к малоберцовой кости переднюю и заднюю межмышечные перегородки. Над лодыжками — <b>верхний удерживатель разгибателей</b> (retinaculum mm. extensorum superius), ниже — Y-образный <b>нижний</b> (retinaculum mm. extensorum inferius). Под нижним — каналы (от медиального края): <b>передняя большеберцовая → длинный разгибатель большого пальца → длинный разгибатель пальцев</b>, у каждого своё синовиальное влагалище; позади среднего — канал тыльных сосудов стопы и глубокого малоберцового нерва (Привес, с. 249–250; карточка Сапина 43).",
+     "h": [
+      "fascia_cruris",
+      "retinaculum_extensorum_superius",
+      "retinaculum_extensorum_inferius",
+      "vagina_tendinis_tibialis_anterioris"
+     ]
+    },
+    {
+     "t": "Удерживатели сгибателей и малоберцовых мышц",
+     "text": "<b>Удерживатель сгибателей</b> (retinaculum mm. flexorum) — между медиальной лодыжкой и пяточной костью; три костно-фиброзных канала (от лодыжки): <b>задняя большеберцовая → длинный сгибатель пальцев → длинный сгибатель большого пальца</b>, плюс канал задних большеберцовых сосудов и большеберцового нерва.<br>Позади латеральной лодыжки — <b>верхний и нижний удерживатели малоберцовых мышц</b> (retinacula mm. peroneorum); оба сухожилия в одном общем синовиальном влагалище (Привес, с. 250–251; карточки Сапина 40, 42).",
+     "h": [
+      "retinaculum_flexorum_pedis",
+      "retinaculum_peroneorum_superius",
+      "tendo_calcaneus"
+     ]
+    },
+    {
+     "t": "Подошвенный апоневроз",
+     "text": "<b>Подошвенный апоневроз</b> (aponeurosis plantaris) — от пяточного бугра к основаниям пальцев, сращён с коротким сгибателем пальцев, делится на 5 пучков к фиброзным влагалищам пальцев. Две перегородки от его краёв делят подошву на медиальное, промежуточное и латеральное вместилища — по ним распространяется гной. По краям короткого сгибателя — <b>медиальная и латеральная подошвенные борозды</b> с сосудами и нервами (Привес, с. 251, 253).",
+     "h": [
+      "aponeurosis_plantaris",
+      "pars_anularis_vaginae_fibrosae"
      ]
     }
    ]
