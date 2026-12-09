@@ -4928,6 +4928,20 @@ function renderScenarioIntro(topicId) {
   document.getElementById('app').innerHTML = html;
 }
 
+// заголовок шага: «Русское (латынь)» — латынь тёмно-серым
+function scnTitleHtml(topicId, t) {
+  const cyr = /[А-Яа-яЁё]/;
+  const own = (typeof SCN_LAT !== 'undefined' && SCN_LAT[topicId] || {})[t];
+  if (own && own.includes('|')) { const k = own.indexOf('|'); return `${own.slice(0, k)} <span class="scn-lat">(${own.slice(k + 1)})</span>`; }
+  let m = t.match(/^(.*?) — ([^—]+)$/);
+  if (m && !cyr.test(m[2])) return `${m[1]} <span class="scn-lat">(${m[2]})</span>`;
+  m = t.match(/^(.*\S) \(([^()]+)\)$/);
+  if (m && !cyr.test(m[2])) return `${m[1]} <span class="scn-lat">(${m[2]})</span>`;
+  const lat = (typeof SCN_LAT !== 'undefined' && SCN_LAT[topicId] || {})[t];
+  if (!lat) return t;
+  const k = lat.indexOf('|');   // «новое русское|латынь» — когда латынь была вписана в сам заголовок
+  return k >= 0 ? `${lat.slice(0, k)} <span class="scn-lat">(${lat.slice(k + 1)})</span>` : `${t} <span class="scn-lat">(${lat})</span>`;
+}
 function renderScenario(topicId) {
   if (!SCN || SCN.topicId !== topicId) return renderScenarioIntro(topicId);
   const topic = findTopic(topicId), sc = scenarioOf(topicId), S = SCN;
@@ -4959,7 +4973,7 @@ function renderScenario(topicId) {
       .map(h => `<span class="scn-ring${S.pick ? (S.pick === h.term ? ' scn-ring-on' : ' scn-ring-dim') : ''}" style="left:${h.x}%;top:${h.y}%"></span>`).join('') : '';
     html += `<div class="pic-wrap scn-pic" onclick="openImageZoom('${img.src}')"><img src="${IMAGES[img.src]}" draggable="false">${rings}</div>`;
   }
-  html += `<div class="scn-step"><div class="scn-num">Шаг ${S.idx + 1}</div><div class="scn-title">${st.t}</div>`;
+  html += `<div class="scn-step"><div class="scn-num">Шаг ${S.idx + 1}</div><div class="scn-title">${scnTitleHtml(topicId, st.t)}</div>`;
   if (S.shown) html += `<div class="scn-text">${st.text}</div>`;
   html += `<div class="scn-src">Источник: ${sc.book || SCENARIO_BOOK}, ${sc.src}</div></div>`;
   if (S.shown) html += scnLegend(topic, img, ids);
