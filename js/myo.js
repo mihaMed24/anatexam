@@ -209,3 +209,26 @@ function renderMaSetup() {
     <div class="rc-note" style="margin-top:12px">Тексты — по М. Г. Привесу, «Анатомия человека»; сегменты спинного мозга — по Р. Д. Синельникову, т. 1. Где сегменты не проверены, указан только нерв.</div></div>`;
   document.getElementById('app').innerHTML = html;
 }
+
+/* Прогрессия внутри блока мышц: в теме спрашиваем только её «свои» термины и термины прошлых тем блока.
+   Термин «свой» для темы, где он разобран (есть в фактах мышц или в шагах сценария); если такой темы нет — для первой темы, где он встречается.
+   Термины следующих тем убираем из темы вместе с их кружками на картинках (цифра на карточке остаётся, но не нажимается). */
+(function myoProgression() {
+  ['mytrunk', 'myupper', 'mylower'].forEach(sid => {
+    const sec = CONTENT.sections.find(s => s.id === sid); if (!sec) return;
+    const topics = sec.topics;
+    const own = topics.map(t => new Set([
+      ...Object.keys(((typeof MYO_FACTS !== 'undefined' && MYO_FACTS[t.id]) || {}).muscles || {}),
+      ...(((typeof SCENARIOS !== 'undefined' && SCENARIOS[t.id]) || {}).steps || []).flatMap(s => s.h || [])]));
+    const home = {};
+    topics.forEach((t, i) => t.terms.forEach(x => { if (own[i].has(x.id) && home[x.id] === undefined) home[x.id] = i; }));
+    topics.forEach((t, i) => t.terms.forEach(x => { if (home[x.id] === undefined) home[x.id] = i; }));
+    topics.forEach((t, i) => {
+      const later = new Set(t.terms.filter(x => home[x.id] > i).map(x => x.id));
+      if (!later.size) return;
+      t.terms = t.terms.filter(x => !later.has(x.id));
+      (t.images || []).forEach(im => { im.hotspots = im.hotspots.filter(h => !later.has(h.term)); });
+      t.images = (t.images || []).filter(im => im.hotspots.length);
+    });
+  });
+})();

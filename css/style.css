@@ -882,9 +882,15 @@
   .ax-setlab { font-size: 13px; font-weight: 800; color: var(--muted); margin: 12px 0 6px; }
   .ax-how { margin: 0 0 10px; padding-left: 20px; font-size: 14px; line-height: 1.5; }
   .ax-tbl-wrap { overflow-x: auto; }
-  .ax-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  .ax-tbl th, .ax-tbl td { border-bottom: 1px solid var(--paper-alt); padding: 6px 4px; text-align:left; vertical-align: top; }
-  .ax-tbl th { font-size: 12px; color: var(--muted); }
+  /* таблицы справочника и сводные таблицы — одна «грамотная» таблица с сеткой */
+  .gl-table, .ax-tbl { width:100%; border-collapse:separate; border-spacing:0; border:1px solid #cfc6b4; border-radius:10px; overflow:hidden; font-size:14px; margin:6px 0 14px; background:#fffdf8; }
+  .gl-table th, .ax-tbl th { background:#3f6b55; color:#fff; text-align:left; font-weight:600; padding:9px 12px; border-right:1px solid rgba(255,255,255,.25); vertical-align:bottom; }
+  .gl-table td, .ax-tbl td { padding:9px 12px; vertical-align:top; text-align:left; border-top:1px solid #e3dccd; border-right:1px solid #e3dccd; line-height:1.45; }
+  .gl-table th:last-child, .gl-table td:last-child, .ax-tbl th:last-child, .ax-tbl td:last-child { border-right:none; }
+  .gl-table tr:nth-child(odd) td, .ax-tbl tr:nth-child(odd) td { background:#f7f3ea; }
+  .gl-table td:first-child { min-width:170px; }
+  .gl-table td:first-child i { color:#5c5c5c; display:block; margin-top:2px; }
+  @media (max-width: 600px) { .gl-table, .ax-tbl { font-size:13px; } .gl-table th, .gl-table td, .ax-tbl th, .ax-tbl td { padding:7px 8px; } .gl-table td:first-child { min-width:120px; } }
   .ax-tbl tr.bad td:first-child, .ax-tbl tr.bad td:nth-child(2) { color: var(--red); font-weight: 700; }
   @media (min-width: 1100px) {
     body[data-screen=axes] #app, body[data-screen=axesSetup] #app { max-width: 900px; }
