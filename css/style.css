@@ -942,3 +942,4 @@
 .scn-cards{display:flex;gap:6px;align-items:center;margin:8px 0;flex-wrap:wrap}
 .scn-cardbtn,.scn-cardarrow{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
 .scn-cardbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}.scn-cardarrow:disabled{opacity:.35;cursor:default}
+.rv-stat{margin-left:auto;font-size:13px;color:#5c5c5c;white-space:nowrap;padding-left:8px}

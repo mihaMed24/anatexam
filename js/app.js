@@ -424,18 +424,11 @@ function renderMap() {
         </div>
         ${guideBtn('exam')}
       </div>
-      <div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({screen:'stestSetup'}))})'>
+      <div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({screen:'reviews'}))})'>
         <div class="node-emoji">🧪</div>
         <div class="node-body">
-          <div class="node-title">Тест по черепу <span class="new-badge">новое</span></div>
-          <div class="node-latin">Вопросы теста кафедры: «Укажите» — выбор вариантов, «Перечислите/Назовите» — письменно</div>
-        </div>
-      </div>
-      <div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({screen:'otestSetup'}))})'>
-        <div class="node-emoji">🦴</div>
-        <div class="node-body">
-          <div class="node-title">Тест обзора: артрология <span class="new-badge">новое</span></div>
-          <div class="node-latin">50 вопросов теста кафедры, только выбор вариантов; 10 вопросов «как на опросе»</div>
+          <div class="node-title">Обзорные тесты <span class="new-badge">новое</span></div>
+          <div class="node-latin">Тесты кафедры к обзорным занятиям: череп, артрология, миология</div>
         </div>
       </div>
       <div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({screen:'axesSetup'}))})'>
@@ -722,10 +715,13 @@ function renderGroup(groupId) {
   });
   if (/^a_/.test(g.id)) { const gs = { a_axial: 'head', a_upper: 'upper', a_lower: 'lower', a_all: 'all' }[g.id];
     html += `<div class="section-block"><div class="section-title"><span class="icon">🧭</span><span>Проверь себя</span></div>
-    <div class="topic-node" onclick="APP.goToJSON(JSON.stringify({ screen: 'otestSetup' }))"><div class="node-emoji">🦴</div>
+    <div class="topic-node" onclick="APP.goToJSON(JSON.stringify({ screen: 'otestSetup', test: 'arthro' }))"><div class="node-emoji">🦴</div>
     <div class="node-body"><div class="node-title">Тест обзора: артрология <span class="new-badge">новое</span></div><div class="node-latin">50 вопросов теста кафедры, выбор вариантов</div></div></div>
     <div class="topic-node" onclick="AX_SET='${gs}'; APP.goToJSON(JSON.stringify({ screen: 'axesSetup' }))"><div class="node-emoji">🧭</div>
     <div class="node-body"><div class="node-title">Оси и движения <span class="new-badge">новое</span></div><div class="node-latin">Форма → оси → движения: ${AXGRP[gs].toLowerCase()} · ${gs === 'all' ? AXJ.length : AXJ.filter(j => j.grp === gs).length} суставов</div></div></div></div>`; }
+  if (/^m_/.test(g.id)) html += `<div class="section-block"><div class="section-title"><span class="icon">🧪</span><span>Проверь себя</span></div>
+    <div class="topic-node" onclick="APP.goToJSON(JSON.stringify({ screen: 'otestSetup', test: 'myo' }))"><div class="node-emoji">💪</div>
+    <div class="node-body"><div class="node-title">Тест обзора: миология <span class="new-badge">новое</span></div><div class="node-latin">${MTEST.length} вопросов теста кафедры, выбор вариантов</div></div></div></div>`;
   if (g.id === 'skull') html += `<div class="section-block"><div class="section-title"><span class="icon">🧪</span><span>Проверь себя</span></div>
     <div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify({ screen: 'stestSetup' }))})'><div class="node-emoji">🧪</div>
     <div class="node-body"><div class="node-title">Тест по черепу</div><div class="node-latin">Вопросы теста кафедры: «Укажите» — выбор вариантов, «Перечислите/Назовите» — письменно</div></div></div></div>`;
@@ -1734,6 +1730,7 @@ function render() {
   if (VIEW.screen === 'recall') return renderRecall();
   if (VIEW.screen === 'ageSetup') return renderAgeSetup();
   if (VIEW.screen === 'stestSetup') return renderSTestSetup();
+  if (VIEW.screen === 'reviews') return renderReviews();
   if (VIEW.screen === 'otestSetup') return renderOTestSetup();
   if (VIEW.screen === 'tstat') return renderTStat();
   if (VIEW.screen === 'otest') return renderOTest();
@@ -4799,7 +4796,7 @@ const PROGRAM = [
     { t: 'Миология. Мышцы и фасции спины и живота. Паховый канал. Мышцы и фасции шеи. Топография шеи.', go: { screen: 'group', groupId: 'm_trunk' } },
     { t: 'Мышцы пояса и свободной верхней конечности. Фасции и топография верхней конечности.', go: { screen: 'group', groupId: 'm_upper' } },
     { t: 'Мышцы пояса и свободной нижней конечности. Фасции и топография нижней конечности.', go: { screen: 'group', groupId: 'm_lower' } },
-    { t: 'Обзорное занятие по миологии. Подведение итогов I семестра.', rev: 1 },
+    { t: 'Обзорное занятие по миологии. Подведение итогов I семестра.', rev: 1, go: { screen: 'otestSetup', test: 'myo' } },
   ] },
   { sem: 2, title: '2 семестр', year: '2026/27, 1 курс', lessons: [
     { t: 'Общий обзор органов пищеварения. Полость рта. Глотка.' },
@@ -5369,7 +5366,7 @@ function stestAnsList(q, s) {
 
 function renderSTestSetup() {
   const weak = stestWeak();
-  let html = renderTopbar() + backRow('Карта тем', { screen: 'map' });
+  let html = renderTopbar() + backRow('Обзорные тесты', { screen: 'reviews' });
   html += `<div class="hub-header"><h1>🧪 Тест по черепу</h1>
     <div class="hub-latin">${STEST.length} вопросов из теста кафедры, вперемешку — как на зачёте.</div></div>
     <div class="game-body">
@@ -6181,7 +6178,7 @@ function renderAxesSetup() {
 
 /* ---------- статистика тестов: последние 10 попаданий каждого вопроса ---------- */
 const THIST_KEY = 'anatoQuestTestHist_v1', THIST_N = 10;
-const TEST_META = { skull: { title: 'Тест по черепу', back: 'stestSetup' }, arthro: { title: 'Тест обзора: артрология', back: 'otestSetup' } };
+const TEST_META = { skull: { title: 'Тест по черепу', back: 'stestSetup' }, arthro: { title: 'Тест обзора: артрология', back: 'otestSetup' }, myo: { title: 'Тест обзора: миология', back: 'otestSetup' } };
 function thAll() { try { const o = JSON.parse(localStorage.getItem(THIST_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
 function thKey(test) { return (getActiveProfile() || '') + '::' + test; }
 function thTest(test) { const o = thAll()[thKey(test)]; return o && typeof o === 'object' ? o : {}; }
@@ -6194,7 +6191,7 @@ function thWeight(test, i) { const p = thPct(test, i); return p === null ? 4 : 0
 /* взвешенный порядок: вопросы с ошибками встают в очередь раньше */
 function thOrder(test, idx) { return idx.map(i => ({ i, k: Math.pow(Math.random(), 1 / thWeight(test, i)) })).sort((a, b) => b.k - a.k).map(x => x.i); }
 function thFreq(test, i) { const w = thWeight(test, i); return w >= 7 ? 'попадается очень часто' : w >= 4 ? 'попадается часто' : w >= 1.5 ? 'попадается реже' : 'попадается редко'; }
-function thLine(test, i) { const a = thOf(test, i); const wk = test === 'arthro' ? OT && OT.kind : ST && ST.kind;
+function thLine(test, i) { const a = thOf(test, i); const wk = test !== 'skull' ? OT && OT.kind : ST && ST.kind;
   if (wk === 'weak') return `<div class="th-line">🎯 Работа над ошибками в статистику не идёт</div>`;
   if (wk === 'fav') return `<div class="th-line">★ Избранное в статистику не идёт</div>`;
   if (wk === 'one') return `<div class="th-line">📊 Отработка из статистики — в статистику не идёт</div>`; if (!a.length) return ''; const y = a.reduce((x, v) => x + v, 0);
@@ -6204,8 +6201,8 @@ function thCard(test) { const n = Object.keys(thTest(test)).length;
     <div class="mode-body"><div class="mode-title">Статистика</div><div class="mode-desc">${n ? `Процент верных по каждому вопросу за последние 10 попаданий · вопросов: ${n}` : 'Появится после первого теста'}</div></div></div>`; }
 let TSTAT_RESET = false;
 function renderTStat() {
-  const test = VIEW.test === 'arthro' ? 'arthro' : 'skull', Q = test === 'arthro' ? OTEST : STEST, meta = TEST_META[test];
-  const txt = i => test === 'arthro' ? otText(Q[i]) : Q[i].q;
+  const test = OTESTS[VIEW.test] ? VIEW.test : 'skull', Q = test !== 'skull' ? OTESTS[test].q : STEST, meta = TEST_META[test]; if (test !== 'skull') OT_CUR = test;
+  const txt = i => test !== 'skull' ? otText(Q[i]) : Q[i].q;
   const seen = Q.map((_, i) => i).filter(i => thOf(test, i).length);
   const tot = seen.reduce((a, i) => a + thOf(test, i).length, 0), ok = seen.reduce((a, i) => a + thOf(test, i).reduce((x, y) => x + y, 0), 0);
   let html = renderTopbar() + backRow(meta.title, { screen: meta.back });
@@ -6217,7 +6214,7 @@ function renderTStat() {
   seen.sort((a, b) => thPct(test, a) - thPct(test, b) || thOf(test, b).length - thOf(test, a).length).forEach(i => {
     const a = thOf(test, i), p = thPct(test, i), y = a.reduce((x, v) => x + v, 0);
     html += `<div class="th-row"><div class="th-q">${escapeHtml(txt(i))}</div><div class="th-pct ${p < 50 ? 'lo' : p < 80 ? 'mid' : 'hi'}">${p}%</div>
-      <div class="th-dots">${a.map(v => `<span class="th-dot ${v ? 'y' : 'n'}"></span>`).join('')}${'<span class="th-dot"></span>'.repeat(THIST_N - a.length)}<span class="th-freq">${y} из ${a.length} · ${thFreq(test, i)}</span></div><button class="th-solve" onclick="${test === 'arthro' ? 'otStart' : 'stestStart'}('one', ${i})">▶ Решить</button></div>`;
+      <div class="th-dots">${a.map(v => `<span class="th-dot ${v ? 'y' : 'n'}"></span>`).join('')}${'<span class="th-dot"></span>'.repeat(THIST_N - a.length)}<span class="th-freq">${y} из ${a.length} · ${thFreq(test, i)}</span></div><button class="th-solve" onclick="${test !== 'skull' ? 'otStart' : 'stestStart'}('one', ${i})">▶ Решить</button></div>`;
   });
   if (seen.length && seen.length < Q.length) html += `<div class="rc-note" style="margin-top:10px">Ещё не попадались: ${Q.length - seen.length} — они идут в тест с повышенным шансом.</div>`;
   if (seen.length) html += TSTAT_RESET
@@ -6243,58 +6240,79 @@ function tfavCard(test, onclick) { const n = tfavList(test).length;
 
 /* ===================== ТЕСТ ОБЗОРА: АРТРОЛОГИЯ ===================== */
 const OTEST = [{"q": "Укажите, какие виды соединения костей относятся к непрерывным", "o": [["синдесмозы", 1], ["швы", 1], ["вколачивания", 1], ["синхондрозы", 1], ["симфизы", 0]]}, {"q": "Укажите связки срединного атланто-осевого сустава", "o": [["крестообразная", 1], ["крыловидная", 1], ["связка верхушки зуба", 1], ["покровная мембрана", 1], ["желтая связка", 0]]}, {"q": "Назовите связки, которые соединяют дуги позвонков", "o": [["желтая связка", 1], ["передняя продольная связка", 0], ["задняя продольная связка", 0], ["выйная связка", 0], ["крыловидная связка", 0]]}, {"q": "Укажите форму грудино-ключичного сустава", "o": [["блоковидный", 0], ["седловидный", 1], ["мыщелковый", 0], ["шаровидный", 0], ["эллипсовидный", 0]]}, {"q": "Укажите, каким суставом является плечевой сустав", "o": [["простой", 1], ["сложный", 0], ["комплексный", 0], ["комбинированный", 0], ["многоосный", 1]]}, {"q": "Укажите форму лучезапястного сустава", "o": [["блоковидный", 0], ["седловидный", 0], ["мыщелковый", 0], ["эллипсовидный", 1], ["цилиндрический", 0]]}, {"q": "Перечислите кости и части костей, образующие большой таз", "o": [["ветви лобковых костей", 0], ["5 поясничный позвонок", 1], ["крестец", 0], ["крылья подвздошных костей", 1], ["ветвь седалищной кости", 0]]}, {"q": "Назовите, какие вспомогательные элементы сустава делят полость сустава на камеры (части, этажи и т.д.)", "o": [["диски", 1], ["мениски", 1], ["суставные губы", 0], ["суставные сумки", 0], ["связки", 0]]}, {"q": "Укажите связки крестцово-подвздошного сустава", "o": [["передняя крестцово-подвздошная", 1], ["задняя крестцово-подвздошная", 1], ["латеральная крестцово-подвздошная", 0], ["межкостная", 1], ["подвздошно-поясничная", 1]]}, {"q": "Укажите форму межфаланговых суставов стопы", "o": [["блоковидные", 1], ["мыщелковые", 0], ["седловидные", 0], ["шаровидные", 0], ["эллипсовидные", 0]]}, {"q": "Перечислите типы швов, соединяющие кости черепа", "o": [["зубчатый", 1], ["чешуйчатый", 1], ["плоский", 1], ["комбинированный", 0], ["комплексный", 0]]}, {"q": "Укажите форму срединного атланто-осевого сустава", "o": [["блоковидный", 0], ["цилиндрический", 1], ["эллипсовидный", 0], ["мыщелковый", 0], ["шаровидный", 0]]}, {"q": "Назовите, какие связки соединяют тела позвонков", "o": [["желтые", 0], ["передняя продольная", 1], ["задняя продольная", 1], ["выйная", 0], ["крыловидная", 0]]}, {"q": "Укажите, каким суставом является акромиально-ключичный сустав", "o": [["простой", 1], ["сложный", 0], ["комплексный", 0], ["комбинированный", 0], ["плоский", 1]]}, {"q": "Перечислите структуры, образующие малый таз", "o": [["крестец", 1], ["копчик", 1], ["ветви лобковых костей", 1], ["лобковый симфиз", 1], ["гребни подвздошных костей", 0]]}, {"q": "Охарактеризуйте таранно-пяточно-ладьевидный сустав", "o": [["простой", 0], ["сложный", 1], ["комплексный", 0], ["комбинированный", 0], ["одноосный", 0]]}, {"q": "Укажите внутрикапсульные связки тазобедренного сустава", "o": [["продольная связка вертлужной впадины", 0], ["поперечная связка вертлужной впадины", 1], ["связка головки бедренной кости", 1], ["круговая зона", 0], ["лобково-бедренная связка", 0]]}, {"q": "Перечислите симфизы тела человека", "o": [["межпозвоночный", 1], ["лобковый", 1], ["рукоятки грудины", 0], ["крестцовый", 0], ["копчиковый", 0]]}, {"q": "Укажите, к каким соединениям относятся межпозвоночные диски", "o": [["синдесмозы", 0], ["симфизы", 1], ["диартрозы", 0], ["синхондрозы", 1], ["синостозы", 0]]}, {"q": "Укажите связки локтевого сустава", "o": [["локтевая коллатеральная связка", 1], ["лучевая коллатеральная связка", 1], ["кольцевая связка лучевой кости", 1], ["кольцевая связка локтевой кости", 0], ["передняя коллатеральная связка", 0]]}, {"q": "Назовите движения, возможные во 2-5 пястно-фаланговых суставах", "o": [["сгибание-разгибание", 1], ["приведение-отведение", 1], ["вращение кнутри-кнаружи", 0], ["круговое движение", 1], ["все ответы верные", 0]]}, {"q": "Пограничная линия (верхняя апертура малого таза) образована", "o": [["дугообразная линия", 1], ["мыс", 1], ["верхний край лобкового симфиза", 1], ["лобковый гребень", 1], ["подвздошно-лобковое возвышение", 0]]}, {"q": "Укажите, каким суставом является голеностопный сустав", "o": [["простой", 0], ["сложный", 1], ["комплексный", 0], ["комбинированный", 0], ["одноосный", 1]]}, {"q": "Укажите внекапсульные (наружные) связки тазобедренного сустава", "o": [["подвздошно-бедренная", 1], ["поперечная связка вертлужной впадины", 0], ["лобково-бедренная", 1], ["седалищно-бедренная", 1], ["круговая зона", 1]]}, {"q": "Укажите форму межплюсневых суставов", "o": [["блоковидные", 0], ["мыщелковые", 0], ["седловидные", 0], ["плоские", 1], ["эллипсовидные", 0]]}, {"q": "Перечислите, чем образована нижняя апертура малого таза", "o": [["нижние края нижних ветвей лобковых костей", 1], ["нижние края ветвей седалищных костей", 1], ["седалищные бугры", 1], ["верхушка копчика", 1], ["вертлужная впадина", 0]]}, {"q": "Укажите, каким суставом является локтевой сустав", "o": [["простой", 0], ["сложный", 1], ["комплексный", 0], ["комбинированный", 0], ["многоосный", 0]]}, {"q": "Укажите внутрикапсульные связки коленного сустава", "o": [["передняя крестообразная", 1], ["задняя крестообразная", 1], ["латеральная крестообразная", 0], ["поперечная связка колена", 1], ["большеберцовая коллатеральная", 0]]}, {"q": "Назовите вспомогательные образования, присущие суставам", "o": [["суставные диски", 1], ["суставные мениски", 1], ["суставные губы", 1], ["суставные связки", 1], ["синовиальные сумки", 1]]}, {"q": "Укажите лордозы позвоночного столба", "o": [["шейный", 1], ["грудной", 0], ["поясничный", 1], ["крестцовый", 0], ["копчиковый", 0]]}, {"q": "Перечислите суставы верхней конечности, которые принимают участие в образовании комбинированного сустава", "o": [["плечевой", 0], ["плечелоктевой", 0], ["проксимальный лучелоктевой", 1], ["дистальный лучелоктевой", 1], ["лучезапястный", 0]]}, {"q": "Укажите, каким суставом является дистальный лучелоктевой сустав", "o": [["простой", 1], ["сложный", 0], ["комплексный", 0], ["комбинированный", 1], ["одноосный", 1]]}, {"q": "Укажите, чему равен межостный размер (distantia spinarum) большого таза", "o": [["21-23 см", 0], ["23-25 см", 0], ["25-27 см", 1], ["27-29 см", 0], ["30-32 см", 0]]}, {"q": "Укажите, каким суставом является тазобедренный сустав", "o": [["простой", 1], ["сложный", 0], ["комплексный", 0], ["комбинированный", 0], ["чашеобразный", 1]]}, {"q": "Укажите внекапсульные (наружные) связки коленного сустава", "o": [["большеберцовая коллатеральная", 1], ["малоберцовая коллатеральная", 1], ["связка надколенника", 1], ["косая подколенная связка", 1], ["передняя крестообразная", 0]]}, {"q": "Укажите форму таранно-пяточно-ладьевидного сустава", "o": [["блоковидный", 0], ["мыщелковый", 0], ["седловидный", 0], ["шаровидный", 1], ["эллипсовидный", 0]]}, {"q": "Укажите, чему равен межгребневый размер (distantia cristarum) большого таза", "o": [["27-29 см", 1], ["21-23 см", 0], ["23-25 см", 0], ["25-27 см", 0], ["30-32 см", 0]]}, {"q": "Укажите, каким суставом является крестцово-подвздошный сустав", "o": [["простой", 1], ["сложный", 0], ["комплексный", 0], ["комбинированный", 0], ["плоский", 1]]}, {"q": "Укажите, какие суставы верхней конечности относятся к сложным", "o": [["плечевой", 0], ["локтевой", 1], ["лучезапястный", 1], ["запястно-пястный сустав 1 пальца", 0]]}, {"q": "Укажите связки лучезапястного сустава", "o": [["лучевая коллатеральная связка запястья", 1], ["локтевая коллатеральная связка запястья", 1], ["ладонная лучезапястная связка", 1], ["тыльная лучезапястная связка", 1], ["лучистая связка", 0]]}, {"q": "Укажите, чему равен межвертельный размер (distantia trochanterica) большого таза", "o": [["21-23 см", 0], ["23-25 см", 0], ["25-27 см", 0], ["27-29 см", 0], ["30-32 см", 1]]}, {"q": "Укажите, чему равен прямой размер входа в малый таз", "o": [["10 см", 0], ["11 см", 1], ["12 см", 0], ["13 см", 0], ["14 см", 0]]}, {"q": "Укажите, какие суставы относятся к многоосным", "o": [["цилиндрический", 0], ["шаровидный", 1], ["блоковидный", 0], ["плоский", 1], ["эллипсовидный", 0]]}, {"q": "Укажите, какие суставы относятся к одноосным", "o": [["цилиндрический", 1], ["седловидный", 0], ["шаровидный", 0], ["блоковидный", 1], ["мыщелковый", 0]]}, {"q": "Охарактеризуйте запястно-пястный сустав 1 пальца", "o": [["простой", 1], ["сложный", 0], ["плоский", 0], ["комбинированный", 0], ["седловидный", 1]]}, {"q": "Назовите, какие суставы нижней конечности относятся к сложным", "o": [["крестцово-подвздошный", 0], ["тазобедренный", 0], ["коленный", 1], ["голеностопный", 1], ["межфаланговый", 0]]}, {"q": "Перечислите, какими суставами образован поперечный сустав предплюсны (Шопаров сустав)", "o": [["пяточно-кубовидный", 1], ["подтаранный", 0], ["таранно-ладьевидный", 1], ["таранно-пяточный", 0], ["голеностопный", 0]]}, {"q": "Укажите, какие суставы относятся к двуосным", "o": [["цилиндрический", 0], ["седловидный", 1], ["эллипсовидный", 1], ["мыщелковый", 1], ["шаровидный", 0]]}, {"q": "Перечислите основные признаки сустава", "o": [["суставная полость", 1], ["суставная связка", 0], ["суставные поверхности", 1], ["суставная капсула", 1], ["синовиальные сумки", 0]]}, {"q": "Перечислите собственные связки лопатки", "o": [["верхняя поперечная", 1], ["нижняя поперечная", 1], ["клювовидно-акромиальная", 1], ["клювовидно-ключичная", 0], ["акромиально-ключичная", 0]]}];
+/* Тест обзора: миология — вопросы MyTestStudent (09.12.2026), только подтверждённые ответы */
+const MTEST = [{"q": "Какие структуры участвуют в образовании сторон сонного треугольника", "o": [["нижняя челюсть", 0], ["двубрюшная мышца", 1], ["грудино-ключично-сосцевидная мышца", 1], ["лопаточно-подъязычная мышца", 1], ["шилоподъязычная мышца", 0]]}, {"q": "Какие структуры участвуют в образовании поднижнечелюстного треугольника", "o": [["двубрюшная мышца", 1], ["шило-подъязычная мышца", 0], ["поднижнечелюстная слюнная железа", 0], ["край нижней челюсти", 1], ["челюстно-подъязычная мышца", 0]]}, {"q": "Укажите границы бедренного треугольника", "o": [["короткая приводящая мышца", 0], ["паховая связка", 1], ["портняжная мышца", 1], ["гребенчатая мышца", 0], ["длинная приводящая мышца", 1]]}, {"q": "Назовите мышцы медиальной группы подошвенной поверхности стопы", "o": [["короткий сгибатель большого пальца", 1], ["мышца, приводящая большой палец стопы", 1], ["мышца, отводящая большой палец стопы", 1], ["подошвенная мышца", 0], ["задняя большеберцовая мышца", 0]]}, {"q": "Какими анатомическими структурами ограничено трехстороннее отверстие на задней стенке подмышечной полости", "o": [["большая круглая мышца", 1], ["локтевая мышца", 0], ["трехглавая мышца", 1], ["подлопаточная мышца", 1], ["плечевая кость", 0]]}, {"q": "Укажите топографические образования, имеющиеся на передней стенке подмышечной полости", "o": [["ключично-грудной треугольник", 1], ["подгрудной треугольник", 1], ["четырехстороннее отверстие", 0], ["грудной треугольник", 1], ["трехстороннее отверстие", 0]]}, {"q": "Укажите структуры, участвующие в образовании стенок нижнего мышечно-малоберцового канала", "o": [["задняя большеберцовая мышца", 1], ["длинный сгибатель пальцев", 0], ["короткая малоберцовая мышца", 0], ["длинный сгибатель большого пальца", 1], ["малоберцовая кость", 1]]}, {"q": "Какие анатомические образования входят в состав вспомогательного аппарата мышц", "o": [["связки", 0], ["сесамовидные кости", 1], ["влагалища сухожилий", 1], ["фасции", 1], ["синовиальные сумки", 1]]}, {"q": "Какие анатомические структуры соответствуют глубокому паховому кольцу на задней поверхности передней брюшной стенки", "o": [["надпузырная ямка", 0], ["медиальная паховая ямка", 0], ["медиальная паховая связка", 0], ["сосудистая лакуна", 0], ["латеральная паховая ямка", 1]]}, {"q": "Укажите структуры, участвующие в образовании стенок пахового канала", "o": [["паховая связка", 1], ["широчайшая мышца спины", 0], ["внутренняя косая мышца живота", 1], ["поперечная фасция", 1], ["прямая мышца живота", 0]]}, {"q": "Какие анатомические структуры участвуют в образовании передней стенки влагалища прямой мышцы живота ниже пупка", "o": [["апоневроз наружной косой мышцы живота", 1], ["паховая связка", 0], ["апоневроз внутренней косой мышцы живота", 1], ["пирамидальная мышца", 0], ["апоневроз поперечной мышцы живота", 1]]}, {"q": "Какие анатомические структуры участвуют в образовании задней стенки влагалища прямой мышцы живота выше пупка", "o": [["апоневроз наружной косой мышцы живота", 0], ["паховая связка", 0], ["апоневроз внутренней косой мышцы живота", 1], ["пирамидальная мышца", 0], ["апоневроз поперечной мышцы живота", 1]]}, {"q": "Укажите мышцы, которые вращают плечо кнаружи (супинируют)", "o": [["надостная мышца", 0], ["подлопаточная мышца", 0], ["подостная мышца", 1], ["большая круглая мышца", 0], ["малая круглая мышца", 1]]}, {"q": "Укажите мышцы, которые вращают плечо внутрь (пронируют)", "o": [["клювовидно-плечевая мышца", 0], ["подостная мышца", 0], ["малая круглая мышца", 0], ["подлопаточная мышца", 1], ["большая круглая мышца", 1]]}, {"q": "Какие мышцы опускают нижнюю челюсть", "o": [["лестничные мышцы", 0], ["челюстно-подъязычная мышца", 1], ["жевательная мышца", 0], ["щито-подъязычная мышца", 0], ["подбородочно-подъязычная мышца", 1]]}, {"q": "Укажите надподъязычные мышцы", "o": [["двубрюшная мышца", 1], ["челюстно-подъязычная мышца", 1], ["щито-подъязычная мышца", 0], ["шило-подъязычная мышца", 1], ["подбородочно-подъязычная мышца", 1]]}, {"q": "Укажите подподъязычные мышцы", "o": [["грудино-подъязычная мышца", 1], ["грудино-щитовидная мышца", 1], ["челюстно-подъязычная мышца", 0], ["лопаточно-подъязычная мышца", 1], ["щито-подъязычная мышца", 1]]}, {"q": "Укажите особенности строения и топографии, которые присущи мимическим мышцам", "o": [["образованы гладкомышечными волокнами", 0], ["не покрыты фасцией", 1], ["располагаются поверхностно под кожей", 1], ["сосредоточены вокруг естественных отверстий лица", 1], ["прикрепляются к коже", 1]]}, {"q": "Назовите части круговой мышцы глаза", "o": [["глазничная", 1], ["слезная", 1], ["носовая", 0], ["вековая", 1], ["мышца гордецов", 0]]}, {"q": "Укажите структуры, образующие стенки приводящего канала", "o": [["длинная приводящая мышца", 0], ["большая приводящая мышца", 1], ["медиальная широкая мышца", 1], ["короткая приводящая мышца", 0], ["фиброзная пластинка (широко-приводящая)", 1]]}, {"q": "К каким костям прикрепляется мышца — поверхностный сгибатель пальцев", "o": [["основания 2–5 пястных костей", 0], ["головки 2–5 пястных костей", 0], ["средние фаланги 2–5 пальцев", 1], ["проксимальные фаланги 2–5 пальцев", 0], ["дистальные фаланги 2–5 пальцев", 0]]}, {"q": "Укажите каналы, открывающиеся в подколенную ямку", "o": [["нижний мышечно-малоберцовый канал", 0], ["голено-подколенный канал", 0], ["приводящий канал", 1], ["бедренный канал", 0], ["верхний мышечно-малоберцовый канал", 0]]}, {"q": "Укажите мышцы-разгибатели, чьи сухожилия находятся в первом канале запястья", "o": [["сухожилие длинного лучевого разгибателя запястья", 0], ["сухожилие длинной мышцы, отводящей большой палец", 1], ["сухожилие короткого лучевого разгибателя запястья", 0], ["сухожилие длинного разгибателя большого пальца кисти", 0], ["сухожилие короткого разгибателя большого пальца кисти", 1]]}, {"q": "Укажите мышцы возвышения мизинца кисти", "o": [["мышца, противопоставляющая мизинец", 1], ["4-я червеобразная мышца", 0], ["мышца, отводящая мизинец", 1], ["короткая ладонная мышца", 1], ["длинная ладонная мышца", 0]]}, {"q": "Укажите функции, которые выполняют червеобразные мышцы кисти", "o": [["сгибают средние фаланги", 0], ["сгибают проксимальные фаланги", 1], ["разгибают дистальные фаланги", 1], ["разгибают средние фаланги", 1], ["разгибают проксимальные фаланги", 0]]}, {"q": "Укажите пальцы кисти, у которых сухожилия сгибателей пальцев имеют собственные, изолированные от общего, синовиальные влагалища", "o": [["1 палец", 0], ["2 палец", 1], ["3 палец", 1], ["4 палец", 1], ["5 палец", 0]]}, {"q": "Укажите образования, ограничивающие выходное отверстие бедренного канала", "o": [["семенной канатик", 0], ["верхний рог серповидного края поверхностного листка широкой фасции бедра", 1], ["подвздошно-гребенчатая дуга", 0], ["серповидный край поверхностного листка широкой фасции бедра", 1], ["паховая связка", 0]]}, {"q": "Укажите структуры, образующие стенки бедренного канала", "o": [["паховая связка", 1], ["поперечная фасция", 0], ["глубокая пластинка широкой фасции бедра", 1], ["бедренная вена", 1], ["верхний рожок серповидного края широкой фасции бедра", 1]]}, {"q": "Укажите мышцы, относящиеся к поверхностным мышцам спины", "o": [["верхняя задняя зубчатая мышца", 1], ["мышца, выпрямляющая позвоночник", 0], ["большая и малая ромбовидные мышцы", 1], ["нижняя задняя зубчатая мышца", 1], ["широчайшая мышца спины", 1]]}, {"q": "Укажите мышцы, способствующие расширению грудной клетки", "o": [["большая грудная мышца", 1], ["нижняя задняя зубчатая мышца", 0], ["передняя зубчатая мышца", 1], ["мышца, поднимающая ребра", 1], ["малая грудная мышца", 1]]}, {"q": "Укажите мышцы, которые проходят через большое седалищное отверстие", "o": [["подвздошно-поясничная мышца", 0], ["внутренняя запирательная мышца", 0], ["наружная запирательная мышца", 0], ["грушевидная мышца", 1], ["квадратная мышца бедра", 0]]}, {"q": "На каких костях берет начало широчайшая мышца спины", "o": [["остистые отростки нижних грудных позвонков", 1], ["3–4 нижних ребра", 1], ["остистые отростки поясничных позвонков", 1], ["подвздошный гребень", 1], ["лопатка", 0]]}, {"q": "Укажите структуры, образующие стенки канала лучевого нерва", "o": [["плечелучевая мышца", 0], ["плечевая кость", 1], ["локтевая мышца", 0], ["клювовидно-плечевая мышца", 0], ["трехглавая мышца плеча", 1]]}, {"q": "Укажите структуры, участвующие в образовании стенок верхнего мышечно-малоберцового канала", "o": [["большеберцовая кость", 0], ["малоберцовая кость", 1], ["длинная малоберцовая мышца", 1], ["короткая малоберцовая мышца", 0], ["длинный сгибатель пальцев", 0]]}, {"q": "Укажите функции, которые выполняет грудино-ключично-сосцевидная мышца при одностороннем и при двустороннем сокращении", "o": [["запрокидывание головы назад", 1], ["наклон головы вперед", 0], ["вращение лица в противоположную сторону", 1], ["наклон головы в свою сторону", 1], ["вспомогательная дыхательная мышца", 1]]}];
+const OTESTS = { arthro: { q: OTEST, title: 'Тест обзора: артрология', icon: '🦴' }, myo: { q: MTEST, title: 'Тест обзора: миология', icon: '💪' } };
+let OT_CUR = 'arthro';
+function otQ() { return OTESTS[OT_CUR].q; }
 const OT_KEY = 'anatoQuestOTest_v1', OT_SHORT = 10, OT_FAIL = 3;
 let OT = null;
 function otStore() { try { return JSON.parse(localStorage.getItem(OT_KEY) || '{}'); } catch (e) { return {}; } }
-function otWrong() { const a = otStore()[getActiveProfile() || ''] ; return Array.isArray(a) ? a : []; }
-function otSetWrong(list) { try { const a = otStore(); a[getActiveProfile() || ''] = list; localStorage.setItem(OT_KEY, JSON.stringify(a)); } catch (e) {} }
+function otSKey() { return (getActiveProfile() || '') + (OT_CUR === 'arthro' ? '' : '::' + OT_CUR); }
+function otWrong() { const a = otStore()[otSKey()]; return Array.isArray(a) ? a : []; }
+function otSetWrong(list) { try { const a = otStore(); a[otSKey()] = list; localStorage.setItem(OT_KEY, JSON.stringify(a)); } catch (e) {} }
 function otText(q) { return q.q.replace(/^(Перечислите|Назовите|Охарактеризуйте)/, 'Укажите'); }
-function otStart(kind, one) {
-  let idx = OTEST.map((_, i) => i);
+function otStart(kind, one, test) {
+  if (test) OT_CUR = test;
+  let idx = otQ().map((_, i) => i);
   if (kind === 'one') idx = [one];
-  else if (kind === 'short') idx = thOrder('arthro', idx).slice(0, OT_SHORT);
-  else if (kind === 'weak') idx = thOrder('arthro', otWrong().slice());
-  else if (kind === 'fav') idx = thOrder('arthro', tfavList('arthro').slice());
-  else idx = thOrder('arthro', idx);
+  else if (kind === 'short') idx = thOrder(OT_CUR, idx).slice(0, OT_SHORT);
+  else if (kind === 'weak') idx = thOrder(OT_CUR, otWrong().slice());
+  else if (kind === 'fav') idx = thOrder(OT_CUR, tfavList(OT_CUR).slice());
+  else idx = thOrder(OT_CUR, idx);
   if (!idx.length) return;
-  OT = { kind, k: 0, fails: 0, qs: idx.map(i => ({ i, opts: shuffleArr(OTEST[i].o.map(o => ({ t: o[0], ok: !!o[1] }))), sel: [], done: false, ok: false })) };
+  OT = { kind, k: 0, fails: 0, qs: idx.map(i => ({ i, opts: shuffleArr(otQ()[i].o.map(o => ({ t: o[0], ok: !!o[1] }))), sel: [], done: false, ok: false })) };
   goTo({ screen: 'otest' });
 }
 function otToggle(j) { const c = OT.qs[OT.k]; if (c.done) return; const p = c.sel.indexOf(j); if (p >= 0) c.sel.splice(p, 1); else c.sel.push(j); render(); }
 function otCheck() {
   const c = OT.qs[OT.k]; if (!c.sel.length) return; c.done = true;
   c.ok = c.opts.every((o, j) => o.ok === c.sel.includes(j));
-  if (!['weak', 'fav', 'one'].includes(OT.kind)) thPush('arthro', c.i, c.ok);
+  if (!['weak', 'fav', 'one'].includes(OT.kind)) thPush(OT_CUR, c.i, c.ok);
   let w = otWrong();
   if (!c.ok) { OT.fails++; if (!w.includes(c.i)) w.push(c.i); }
   else if (OT.kind === 'weak') w = w.filter(x => x !== c.i);
   otSetWrong(w); render();
 }
 function otFailed() { return OT.kind === 'short' && OT.fails >= OT_FAIL; }
-function otNext() { if (OT.kind === 'one') { OT = null; goTo({ screen: 'tstat', test: 'arthro' }); window.scrollTo(0, 0); return; } if (otFailed() || OT.k + 1 >= OT.qs.length) { OT.end = true; render(); window.scrollTo(0, 0); return; } OT.k++; render(); window.scrollTo(0, 0); }
-function renderOTestSetup() {
-  const w = otWrong();
+function otNext() { if (OT.kind === 'one') { OT = null; goTo({ screen: 'tstat', test: OT_CUR }); window.scrollTo(0, 0); return; } if (otFailed() || OT.k + 1 >= OT.qs.length) { OT.end = true; render(); window.scrollTo(0, 0); return; } OT.k++; render(); window.scrollTo(0, 0); }
+function renderReviews() {
+  const card = (go, icon, title, desc, n) => `<div class="topic-node" onclick='APP.goToJSON(${JSON.stringify(JSON.stringify(go))})'><div class="node-emoji">${icon}</div>
+    <div class="node-body"><div class="node-title">${title}</div><div class="node-latin">${desc}</div></div>${n !== null ? `<div class="rv-stat">${n}</div>` : ''}</div>`;
+  const seen = (t, Q) => { const k = Object.keys(thTest(t)).length; return k ? `${k}/${Q.length}` : null; };
   let html = renderTopbar() + backRow('Карта тем', { screen: 'map' });
-  html += `<div class="hub-header"><h1>🦴 Тест обзора: артрология</h1>
-    <div class="hub-latin">${OTEST.length} вопросов теста кафедры. Отметь все верные варианты — засчитывается, только если выбраны все верные и ни одного лишнего.</div></div>
+  html += `<div class="hub-header"><h1>🧪 Обзорные тесты</h1><div class="hub-latin">Вопросы тестов кафедры к обзорным занятиям — в том порядке, как идут занятия</div></div>
+    <div class="section-block">
+    ${card({ screen: 'stestSetup' }, '💀', 'Череп', `${STEST.length} вопросов: «Укажите» — выбор вариантов, «Перечислите/Назовите» — письменно`, seen('skull', STEST))}
+    ${card({ screen: 'otestSetup', test: 'arthro' }, '🦴', 'Артрология', `${OTEST.length} вопросов, выбор вариантов; 10 «как на опросе»`, seen('arthro', OTEST))}
+    ${card({ screen: 'otestSetup', test: 'myo' }, '💪', 'Миология <span class="new-badge">новое</span>', `${MTEST.length} вопросов, выбор вариантов; 10 «как на опросе»`, seen('myo', MTEST))}
+    <div class="rc-note" style="margin-top:8px">Цифра справа — сколько вопросов теста уже попадалось.</div></div>`;
+  document.getElementById('app').innerHTML = html;
+}
+function renderOTestSetup() {
+  if (OTESTS[VIEW.test]) OT_CUR = VIEW.test;
+  const T = OTESTS[OT_CUR], w = otWrong();
+  let html = renderTopbar() + backRow('Обзорные тесты', { screen: 'reviews' });
+  html += `<div class="hub-header"><h1>${T.icon} ${T.title}</h1>
+    <div class="hub-latin">${otQ().length} вопросов теста кафедры. Отметь все верные варианты — засчитывается, только если выбраны все верные и ни одного лишнего.</div></div>
     <div class="mode-grid">
       <div class="mode-card" onclick="otStart('short')"><div class="mode-emoji">📝</div><div class="mode-body"><div class="mode-title">Как на опросе</div><div class="mode-desc">${OT_SHORT} случайных вопросов, 3 ошибки — не сдано</div></div></div>
-      <div class="mode-card" onclick="otStart('all')"><div class="mode-emoji">📚</div><div class="mode-body"><div class="mode-title">Все вопросы</div><div class="mode-desc">Все ${OTEST.length} вопросов в случайном порядке</div></div></div>
+      <div class="mode-card" onclick="otStart('all')"><div class="mode-emoji">📚</div><div class="mode-body"><div class="mode-title">Все вопросы</div><div class="mode-desc">Все ${otQ().length} вопросов в случайном порядке</div></div></div>
       <div class="mode-card" ${w.length ? `onclick="otStart('weak')"` : 'style="opacity:.5;cursor:default"'}><div class="mode-emoji">🎯</div><div class="mode-body"><div class="mode-title">Работа над ошибками (${w.length})</div><div class="mode-desc">${w.length ? 'Вопросы, где ты ошибся; верный ответ убирает вопрос из списка' : 'Пока ошибок нет'}</div></div></div>
-      ${tfavCard('arthro', "otStart('fav')")}
-      ${thCard('arthro')}
+      ${tfavCard(OT_CUR, "otStart('fav')")}
+      ${thCard(OT_CUR)}
     </div>`;
   document.getElementById('app').innerHTML = html;
 }
 function renderOTest() {
-  if (!OT) return goTo({ screen: 'otestSetup' });
+  if (!OT) return goTo({ screen: 'otestSetup', test: OT_CUR });
   if (OT.end) return renderOTestResult();
-  const c = OT.qs[OT.k], q = OTEST[c.i], n = OT.qs.length;
+  const c = OT.qs[OT.k], q = otQ()[c.i], n = OT.qs.length;
   let html = renderTopbar() + `<div class="game-topbar">
-    <button class="exit-x" onclick='OT=null; APP.goToJSON(${JSON.stringify(JSON.stringify(OT.kind === 'one' ? { screen: 'tstat', test: 'arthro' } : { screen: 'otestSetup' }))})'>✕</button>
+    <button class="exit-x" onclick='OT=null; APP.goToJSON(${JSON.stringify(JSON.stringify(OT.kind === 'one' ? { screen: 'tstat', test: OT_CUR } : { screen: 'otestSetup', test: OT_CUR }))})'>✕</button>
     <div class="game-progress-bar"><div class="game-progress-fill" style="width:${Math.round(OT.k / n * 100)}%"></div></div>
     <div class="base-counter">${OT.k + 1}/${n}</div>${OT.kind === 'short' ? `<div class="lives-row">${[0, 1, 2].map(i => i < OT.fails ? '❌' : '⚪').join('')}</div>` : ''}</div>
-    <div class="game-body"><div class="tfav-q"><div class="speed-prompt"><div class="sp-sub">ОТМЕТЬ ВСЕ ВЕРНЫЕ</div><div class="sp-main" style="font-size:19px">${escapeHtml(otText(q))}</div></div>${tfavStar('arthro', c.i)}</div><div class="speed-options">`;
+    <div class="game-body"><div class="tfav-q"><div class="speed-prompt"><div class="sp-sub">ОТМЕТЬ ВСЕ ВЕРНЫЕ</div><div class="sp-main" style="font-size:19px">${escapeHtml(otText(q))}</div></div>${tfavStar(OT_CUR, c.i)}</div><div class="speed-options">`;
   c.opts.forEach((o, j) => {
     const on = c.sel.includes(j); let cls = 'speed-opt', mark = on ? '☑' : '☐', tag = '';
     if (c.done) { if (o.ok && on) cls += ' opt-correct'; else if (o.ok) { cls += ' opt-correct'; tag = ' <i>— пропущен</i>'; mark = '☐'; } else if (on) { cls += ' opt-wrong'; tag = ' <i>— лишний</i>'; } }
@@ -6303,7 +6321,7 @@ function renderOTest() {
   });
   html += `</div>`;
   if (!c.done) html += `<button class="btn btn-primary btn-block" style="margin-top:14px" onclick="otCheck()" ${c.sel.length ? '' : 'disabled'}>Проверить</button>`;
-  else html += `<div class="base-answer ${c.ok ? 'ok' : 'bad'}"><div class="base-answer-head">${c.ok ? '✓ Верно' : '✗ Неверно'}</div>Верно: ${q.o.filter(o => o[1]).map(o => escapeHtml(o[0])).join(', ')}${thLine('arthro', c.i)}</div>
+  else html += `<div class="base-answer ${c.ok ? 'ok' : 'bad'}"><div class="base-answer-head">${c.ok ? '✓ Верно' : '✗ Неверно'}</div>Верно: ${q.o.filter(o => o[1]).map(o => escapeHtml(o[0])).join(', ')}${thLine(OT_CUR, c.i)}</div>
     <button class="btn btn-primary btn-block" style="margin-top:14px" onclick="otNext()">${OT.kind === 'one' ? '← К статистике' : otFailed() ? 'Итог: не сдано' : (OT.k + 1 < n ? 'Дальше' : 'Итоги')}</button>`;
   html += `</div>`;
   document.getElementById('app').innerHTML = html;
@@ -6314,11 +6332,11 @@ function renderOTestResult() {
   let html = renderTopbar() + `<div class="result-wrap" style="padding-bottom:10px"><div class="result-pct">${okN} / ${OT.qs.length}</div>
     ${OT.kind === 'short' ? `<h2 class="result-title">${OT.fails < OT_FAIL ? '✅ Сдано' : '❌ Не сдано — 3 ошибки'}</h2>` : ''}
     <div class="result-sub">+${okN * 2} XP</div></div><div class="game-body">`;
-  if (bad.length) html += `<div class="mistakes-block" style="max-width:none"><div class="mistakes-title">Ошибки</div>${bad.map(c => { const q = OTEST[c.i]; return `<div class="mistake-row"><b>${escapeHtml(otText(q))}</b><div class="mistake-ru">Верно: ${q.o.filter(o => o[1]).map(o => escapeHtml(o[0])).join(', ')}</div></div>`; }).join('')}</div>`;
+  if (bad.length) html += `<div class="mistakes-block" style="max-width:none"><div class="mistakes-title">Ошибки</div>${bad.map(c => { const q = otQ()[c.i]; return `<div class="mistake-row"><b>${escapeHtml(otText(q))}</b><div class="mistake-ru">Верно: ${q.o.filter(o => o[1]).map(o => escapeHtml(o[0])).join(', ')}</div></div>`; }).join('')}</div>`;
   else html += `<div class="mistakes-clean">Без ошибок!</div>`;
   const kind = OT.kind;
   html += `<div class="result-actions" style="max-width:none"><button class="btn btn-primary" onclick="otStart('${kind}')">Ещё раз</button>
-    <button class="btn btn-ghost" onclick='OT=null; APP.goToJSON(${JSON.stringify(JSON.stringify({ screen: 'otestSetup' }))})'>К выбору режима</button></div></div>`;
+    <button class="btn btn-ghost" onclick='OT=null; APP.goToJSON(${JSON.stringify(JSON.stringify({ screen: 'otestSetup', test: OT_CUR }))})'>К выбору режима</button></div></div>`;
   document.getElementById('app').innerHTML = html;
 }
 
