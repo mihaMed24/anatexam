@@ -9,9 +9,10 @@ const MA_MODES = {
   mix: ['🎲 Все вперемешку', 'рекомендуется'],
   move: ['🏃 Кто делает движение', 'группы мышц и нервы'],
   nerve: ['⚡ Что выпадет', 'поражение нерва'],
-  desc: ['🔍 Мышца по описанию', 'как на экзамене']
+  desc: ['🔍 Мышца по описанию', 'как на экзамене'],
+  attach: ['📍 Начало и прикрепление', 'откуда и куда идёт']
 };
-const MA_TYPE_LABEL = { move: '🏃 Кто делает движение', nerve: '⚡ Что выпадет', loss: '⚡ Что выпадет', desc: '🔍 Мышца по описанию', nerve2: '🧠 Чем иннервируется' };
+const MA_TYPE_LABEL = { move: '🏃 Кто делает движение', nerve: '⚡ Что выпадет', loss: '⚡ Что выпадет', desc: '🔍 Мышца по описанию', nerve2: '🧠 Чем иннервируется', orig: '📍 Где начинается', ins: '📍 Куда прикрепляется' };
 
 function maStore() { try { return JSON.parse(localStorage.getItem(MA_KEY) || '{}'); } catch (e) { return {}; } }
 function maProf() { return (getActiveProfile() || '') + '::'; }
@@ -97,17 +98,31 @@ function maGenNerve2(id) {
     opts: shuffleArr([f.n].concat(maPickN(others, 3)).map(maNOpt)), ok: [f.n], focus: [id], mus: [id], src: f.src,
     fb: `<b>${maCap(maTerm(id).ru)}</b> — ${maNerve(f.n).lat} (${maNerve(f.n).ru})` + (f.seg ? `, сегменты спинного мозга ${f.seg}` : '') + '.' };
 }
+/* где начинается / куда прикрепляется: даны мышца — выбрать её начало (k='o') или прикрепление (k='i') */
+function maGenAttach(id, k) {
+  const F = maF(), f = F.muscles[id], t = maTerm(id), norm = x => String(x).toLowerCase().replace(/[^а-яёa-z0-9]/g, '');
+  const seen = new Set([norm(f[k])]), opts = [{ id, label: maCap(f[k]) }];
+  const near = Object.keys(F.muscles).filter(x => x !== id && (F.muscles[x].n === f.n || F.moves.some(m => m.m.includes(id) && m.m.includes(x))));
+  shuffleArr(near).concat(shuffleArr(Object.keys(F.muscles).filter(x => x !== id && !near.includes(x)))).forEach(x => {
+    if (opts.length >= 4) return; const v = F.muscles[x][k]; if (!v || seen.has(norm(v))) return; seen.add(norm(v)); opts.push({ id: x, label: maCap(v) });
+  });
+  return { type: k === 'o' ? 'orig' : 'ins', kind: 'single', head: maCap(t.ru), subHead: t.lat,
+    sub: k === 'o' ? 'Где мышца начинается?' : 'Куда мышца прикрепляется?',
+    opts: shuffleArr(opts), ok: [id], focus: [id], mus: [id], src: f.src, longOpts: true,
+    fb: `<b>${maCap(t.ru)}</b>: начало — ${f.o}; прикрепление — ${f.i}.` };
+}
 function maBuild(kind) {
   const F = maF(), muscles = Object.keys(F.muscles), excl = new Set(), used = new Set();
   const m = id => { used.add(id); return id; };
   const nextM = () => { const free = muscles.filter(x => !used.has(x)); return m((free.length ? free : muscles)[Math.floor(Math.random() * (free.length || muscles.length))]); };
-  const mk = t => t === 'move' ? maGenMove(excl) : t === 'nerve' ? maGenNerve(excl) : t === 'loss' ? (maGenLoss() || maGenNerve(excl)) : t === 'desc' ? maGenDesc(nextM()) : maGenNerve2(nextM());
+  const mk = t => t === 'move' ? maGenMove(excl) : t === 'nerve' ? maGenNerve(excl) : t === 'loss' ? (maGenLoss() || maGenNerve(excl)) : t === 'desc' ? maGenDesc(nextM()) : t === 'orig' ? maGenAttach(nextM(), 'o') : t === 'ins' ? maGenAttach(nextM(), 'i') : maGenNerve2(nextM());
   let seq;
   if (kind === 'weak') {
     const w = shuffleArr(maWeak(MA_TOPIC));
-    return w.map((id, i) => i % 2 ? maGenNerve2(id) : maGenDesc(id));
+    return w.map((id, i) => [maGenDesc, maGenNerve2, id => maGenAttach(id, 'o'), id => maGenAttach(id, 'i')][i % 4](id));
   }
-  if (MA_MODE === 'mix') seq = ['move', 'nerve', 'desc', 'nerve2', 'loss', 'desc', 'move', 'nerve', 'desc', 'nerve2'];
+  if (MA_MODE === 'mix') seq = ['move', 'nerve', 'orig', 'desc', 'nerve2', 'loss', 'ins', 'move', 'desc', 'nerve2'];
+  else if (MA_MODE === 'attach') seq = shuffleArr(['orig', 'orig', 'orig', 'orig', 'ins', 'ins', 'ins', 'ins']);
   else if (MA_MODE === 'move') seq = Array(F.moves.length).fill('move');
   else if (MA_MODE === 'nerve') seq = ['nerve', 'loss', 'nerve', 'nerve2', 'nerve', 'loss', 'nerve2', 'nerve'];
   else seq = Array(8).fill('desc');
@@ -204,6 +219,7 @@ function renderMaSetup() {
       <li><b>Кто делает движение</b> — отметь все мышцы, которые его выполняют.</li>
       <li><b>Что выпадет</b> — нерв повреждён: какие мышцы или движения пропадут.</li>
       <li><b>Мышца по описанию</b> — по началу, прикреплению и функции назови мышцу.</li>
+      <li><b>Начало и прикрепление</b> — дана мышца: выбери, где она начинается или куда прикрепляется.</li>
       <li>После ответа — разбор: общий нерв, карточка мышцы, источник и кнопка «Найти на картинке».</li>
       <li>Ошибка — мышца попадает в «Повторить ошибки», пока не ответишь верно 2 раза подряд.</li></ol></div>
     <div class="rc-note" style="margin-top:12px">Тексты — по М. Г. Привесу, «Анатомия человека»; сегменты спинного мозга — по Р. Д. Синельникову, т. 1. Где сегменты не проверены, указан только нерв.</div></div>`;
